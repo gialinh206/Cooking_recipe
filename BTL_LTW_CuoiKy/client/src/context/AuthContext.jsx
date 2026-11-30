@@ -33,14 +33,18 @@ export const AuthProvider = ({ children }) => {
     const { data } = await api.post('/auth/register', { name, email, password });
     saveSession(data);
   }, []);
+  const loginWithGoogle = useCallback(async (credential) => {
+    const { data } = await api.post('/auth/google', { credential });
+    saveSession(data);
+  }, []);
   const logout = useCallback(() => {
     localStorage.removeItem('token');
     setUser(null);
   }, []);
 
   const value = useMemo(
-    () => ({ user, loading, login, register, logout }),
-    [user, loading, login, register, logout]
+    () => ({ user, loading, login, register, loginWithGoogle, logout }),
+    [user, loading, login, register, loginWithGoogle, logout]
   );
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 };

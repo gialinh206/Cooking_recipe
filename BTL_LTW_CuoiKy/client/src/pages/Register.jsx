@@ -2,10 +2,11 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext.jsx';
 import FormField from '../components/FormField.jsx';
+import GoogleButton from '../components/GoogleButton.jsx';
 import { errMsg } from '../api/axios';
 
 const Register = () => {
-  const { register } = useAuth();
+  const { register, loginWithGoogle } = useAuth();
   const navigate = useNavigate();
   const [form, setForm] = useState({ name: '', email: '', password: '', confirm: '' });
   const [errors, setErrors] = useState({});
@@ -35,17 +36,32 @@ const Register = () => {
     }
   };
 
+  const handleGoogleLogin = async (credential) => {
+    try {
+      await loginWithGoogle(credential);
+      navigate('/', { replace: true });
+    } catch (err) {
+      setServerError(errMsg(err));
+    }
+  };
+
   return (
-    <form onSubmit={handleSubmit} className="mx-auto max-w-sm" noValidate>
-      <h1 className="mb-4 text-2xl font-bold">Đăng ký</h1>
-      <FormField label="Họ tên" id="name" value={form.name} onChange={handleChange} error={errors.name} />
-      <FormField label="Email" id="email" type="email" value={form.email} onChange={handleChange} error={errors.email} />
-      <FormField label="Mật khẩu" id="password" type="password" value={form.password} onChange={handleChange} error={errors.password} />
-      <FormField label="Nhập lại mật khẩu" id="confirm" type="password" value={form.confirm} onChange={handleChange} error={errors.confirm} />
-      {serverError && <p className="mb-2 text-red-600" role="alert">{serverError}</p>}
-      <button type="submit" className="btn w-full">Tạo tài khoản</button>
-      <p className="mt-3 text-sm">Đã có tài khoản? <Link to="/login" className="text-orange-600">Đăng nhập</Link></p>
-    </form>
+    <main className="mx-auto max-w-sm">
+      <form onSubmit={handleSubmit} noValidate>
+        <h1 className="mb-4 text-2xl font-bold">Đăng ký</h1>
+        <FormField label="Họ tên" id="name" value={form.name} onChange={handleChange} error={errors.name} />
+        <FormField label="Email" id="email" type="email" value={form.email} onChange={handleChange} error={errors.email} />
+        <FormField label="Mật khẩu" id="password" type="password" value={form.password} onChange={handleChange} error={errors.password} />
+        <FormField label="Nhập lại mật khẩu" id="confirm" type="password" value={form.confirm} onChange={handleChange} error={errors.confirm} />
+        {serverError && <p className="mb-2 text-red-600" role="alert">{serverError}</p>}
+        <button type="submit" className="btn w-full">Tạo tài khoản</button>
+        <p className="mt-3 text-sm">Đã có tài khoản? <Link to="/login" className="text-orange-600">Đăng nhập</Link></p>
+      </form>
+      <GoogleButton
+        onCredential={handleGoogleLogin}
+        onError={(err) => setServerError(errMsg(err))}
+      />
+    </main>
   );
 };
 export default Register;

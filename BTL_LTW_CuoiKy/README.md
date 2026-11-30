@@ -20,6 +20,9 @@ npm install
 npm run dev               # http://localhost:5173
 ```
 
+## Đăng nhập Google (tùy chọn)
+Tạo OAuth Client ID kiểu Web application trong Google Cloud Console. Đặt cùng Client ID vào `server/.env` dưới tên `GOOGLE_CLIENT_ID` và `client/.env` dưới tên `VITE_GOOGLE_CLIENT_ID`. Chỉ cấu hình Client ID công khai ở phía client; không đặt secret của Google trong mã nguồn.
+
 ## Tài khoản demo (sau khi chạy `npm run seed`)
 | Vai trò | Email | Mật khẩu |
 |---|---|---|
