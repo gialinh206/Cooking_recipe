@@ -1,0 +1,170 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  @apply bg-[#f5efe7] text-[#3b241d] dark:bg-gray-900 dark:text-gray-100;
+  background-image: radial-gradient(
+    rgba(85, 62, 47, 0.04) 0.6px,
+    transparent 0.6px
+  );
+  background-size: 10px 10px;
+}
+.input {
+  @apply w-full rounded border border-gray-300 bg-white px-3 py-2 dark:border-gray-600 dark:bg-gray-800;
+}
+.btn {
+  @apply inline-flex items-center justify-center rounded-full bg-[#a63849] px-6 py-3 font-semibold text-white transition hover:bg-[#922f3f] disabled:opacity-50;
+}
+.btn-outline {
+  @apply inline-flex items-center justify-center rounded-full border-2 border-[#4b3027] bg-transparent px-6 py-3 font-semibold text-[#4b3027] transition hover:bg-[#f1e7dc] disabled:opacity-50;
+}
+
+/* ===== Hiệu ứng trang chủ (lấy cảm hứng từ clip) ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+.fade-up {
+  animation: fade-up 0.9s both;
+  animation-delay: var(--d, 0s);
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+}
+
+/* nguyên liệu bay lơ lửng: <i> chịu parallax khi cuộn, <b> nhấp nhô liên tục */
+.ing {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+  will-change: transform;
+}
+.ing b {
+  display: block;
+  animation: bob 6s ease-in-out infinite alternate;
+  animation-delay: var(--d, 0s);
+}
+@keyframes bob {
+  to {
+    transform: translateY(-14px) rotate(8deg);
+  }
+}
+.ing-tom {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #f48a74, #c0392b 70%);
+  box-shadow: 0 8px 12px -6px rgba(0, 0, 0, 0.4);
+}
+.ing-leaf {
+  width: 34px;
+  height: 64px;
+  border-radius: 0 100% 0 100%;
+  background: linear-gradient(135deg, #7fb069, #3f7d3a);
+  transform: rotate(30deg);
+}
+.ing-chi {
+  width: 16px;
+  height: 70px;
+  border-radius: 50% 50% 60% 60% / 20% 20% 80% 80%;
+  background: linear-gradient(#d8402f, #a82a20);
+  transform: rotate(-35deg);
+}
+.ing-lem {
+  width: 64px;
+  height: 42px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff3a8, #f2c230);
+  transform: rotate(-20deg);
+}
+.ing-gar {
+  width: 40px;
+  height: 44px;
+  border-radius: 50% 50% 45% 45%;
+  background: radial-gradient(circle at 40% 30%, #fff, #e4d6c6);
+  box-shadow: inset -4px -6px 8px rgba(0, 0, 0, 0.08);
+}
+.ing-pep {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #3b2a24;
+  box-shadow:
+    16px 8px #3b2a24,
+    30px -4px #3b2a24,
+    10px 22px #3b2a24,
+    34px 20px #3b2a24;
+}
+
+.plate {
+  width: min(100%, 240px);
+  aspect-ratio: 1;
+  margin: 0 auto;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 8px solid #fff;
+  box-shadow: 0 22px 30px -14px rgba(60, 30, 20, 0.5);
+  transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.plate img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.dish:hover .plate,
+.dish:focus-visible .plate {
+  transform: rotate(25deg) scale(1.05);
+}
+.dish-in {
+  animation: fade-up 0.7s both;
+  animation-delay: var(--d, 0s);
+}
+
+.quote-swap {
+  animation: quote-in 0.45s both;
+}
+@keyframes quote-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .fade-up,
+  .dish-in,
+  .quote-swap,
+  .ing b {
+    animation: none;
+  }
+  .plate {
+    transition: none;
+  }
+}
+
+.font-display {
+  font-family: "Fraunces", "Times New Roman", Times, serif;
+}
+.font-ui {
+  font-family: "Nunito", system-ui, "Segoe UI", Arial, sans-serif;
+}
+.font-logo {
+  font-family: "Pacifico", "Fraunces", "Times New Roman", Times, serif;
+}

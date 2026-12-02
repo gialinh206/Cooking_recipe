@@ -1,0 +1,4482 @@
+[
+ {
+  "n": 1,
+  "title": "Phở Bò Hà Nội",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 180,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 450,
+  "calorieUnit": "bát",
+  "description": "Phở Bò Hà Nội - 4 người, nấu khoảng 3 giờ.",
+  "image": "/recipes/01.jpg",
+  "ingredients": [
+   {
+    "name": "Xương ống bò",
+    "amount": 1.5,
+    "unit": "kg"
+   },
+   {
+    "name": "Thăn bò & bắp bò",
+    "amount": 500.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bánh phở tươi",
+    "amount": 800.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hành tây",
+    "amount": 2.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Gừng",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Gói gia vị phở (quế, hồi, thảo quả)",
+    "amount": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hành lá & ngò rí",
+    "amount": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước mắm",
+    "amount": 3.0,
+    "unit": "thìa canh"
+   },
+   {
+    "name": "Đường phèn",
+    "amount": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "Muối",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Chần sơ xương bò 5 phút rồi rửa sạch. Nướng cháy xém hành tây, gừng; rang thơm quế, hồi, thảo quả cho vào túi lọc.",
+   "Ninh xương với 4 lít nước trong 2.5 – 3 giờ (hớt bọt thường xuyên), cho hành gừng nướng và túi gia vị vào ninh 1 giờ cuối.",
+   "Nêm nước mắm, muối, đường phèn. Chần bánh phở, xếp thịt bò thái mỏng, hành lá rồi chan nước dùng sôi."
+  ]
+ },
+ {
+  "n": 2,
+  "title": "Bánh Mì Thịt Nướng Thập Cẩm",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 45,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 480,
+  "calorieUnit": "ổ",
+  "description": "Bánh Mì Thịt Nướng Thập Cẩm - 4 người, nấu khoảng 45 phút.",
+  "image": "/recipes/02.jpg",
+  "ingredients": [
+   {
+    "name": "Bánh mì giòn",
+    "amount": 4.0,
+    "unit": "ổ"
+   },
+   {
+    "name": "Nạc vai heo thái mỏng",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Pate gan",
+    "amount": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bơ trứng gà",
+    "amount": 4.0,
+    "unit": "thìa canh"
+   },
+   {
+    "name": "Đồ chua cà rốt củ cải",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Dưa leo",
+    "amount": 1.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Ngò rí & ớt",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Sả tỏi băm",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Dầu hào",
+    "amount": 1.5,
+    "unit": "thìa"
+   },
+   {
+    "name": "Mật ong",
+    "amount": 1.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nước tương",
+    "amount": 1.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Ướp thịt heo với sả tỏi, dầu hào, mật ong, nước tương, tiêu trong 30 phút.",
+   "Nướng thịt ở 190C trong 15 phút (lật mặt giữa chừng) đến khi xém cạnh.",
+   "Rạch dọc bánh mì, phết bơ trứng và pate, kẹp thịt nướng, dưa leo, đồ chua, ngò rí, ớt và rưới nước tương."
+  ]
+ },
+ {
+  "n": 3,
+  "title": "Bún Chả Hà Nội",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 60,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 550,
+  "calorieUnit": "phần",
+  "description": "Bún Chả Hà Nội - 4 người, nấu khoảng 60 phút.",
+  "image": "/recipes/03.jpg",
+  "ingredients": [
+   {
+    "name": "Ba chỉ heo",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nạc vai xay",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bún tươi",
+    "amount": 800.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đu đủ xanh & cà rốt",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hành tỏi băm",
+    "amount": 3.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nước mắm",
+    "amount": 8.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Mật ong",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nước hàng",
+    "amount": 1.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Đường",
+    "amount": 4.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Giấm",
+    "amount": 3.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Rau sống",
+    "amount": 300.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Ướp riêng ba chỉ thái miếng và thịt xay với hành tỏi, 4 thìa nước mắm, mật ong, nước hàng trong 30 phút. Viên thịt xay thành miếng dẹt.",
+   "Nướng thịt trên than hoa hoặc nồi chiên không dầu ở 180°C khoảng 15 – 20 phút cho vàng thơm.",
+   "Pha nước chấm ấm từ 300 ml nước, 4 thìa nước mắm, đường, giấm và thả dưa góp đu đủ cà rốt. Xếp chả vào bát nước chấm, ăn kèm bún và rau sống."
+  ]
+ },
+ {
+  "n": 4,
+  "title": "Chả Cá Lã Vọng",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 45,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 490,
+  "calorieUnit": "phần",
+  "description": "Chả Cá Lã Vọng - 4 người, nấu khoảng 45 phút.",
+  "image": "/recipes/04.jpg",
+  "ingredients": [
+   {
+    "name": "Phi lê cá lăng hoặc cá quả",
+    "amount": 600.0,
+    "unit": "g"
+   },
+   {
+    "name": "Riềng xay",
+    "amount": 3.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nghệ tươi giã lọc nước",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Mẻ lọc",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Mắm tôm",
+    "amount": 1.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Thì là",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hành lá",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đậu phộng rang",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bún tươi",
+    "amount": 600.0,
+    "unit": "g"
+   },
+   {
+    "name": "Dầu ăn/mỡ lợn",
+    "amount": 4.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Cắt cá thành miếng vuông vừa ăn, ướp với riềng, nước nghệ, mẻ, 1/2 thìa mắm tôm, hạt nêm và chút dầu ăn trong 30 phút.",
+   "Nướng sơ cá ở 190°C trong 10 phút (hoặc áp chảo vàng hai mặt) để miếng cá săn chắc.",
+   "Đặt chảo lên bếp, cho dầu ăn, trút cá vào đảo nóng rồi cho thật nhiều thì là và hành lá cắt khúc vào đảo tái. Ăn nóng với bún, lạc rang và mắm tôm đánh sủi bọt."
+  ]
+ },
+ {
+  "n": 5,
+  "title": "Thịt Kho Tàu (Thịt Kho Trứng)",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 90,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 520,
+  "calorieUnit": "phần",
+  "description": "Thịt Kho Tàu (Thịt Kho Trứng) - 4 người, nấu khoảng 90 phút.",
+  "image": "/recipes/05.jpg",
+  "ingredients": [
+   {
+    "name": "Thịt ba chỉ rút sườn",
+    "amount": 800.0,
+    "unit": "g"
+   },
+   {
+    "name": "Trứng vịt",
+    "amount": 6.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Nước dừa tươi",
+    "amount": 500.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Hành tỏi băm",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nước mắm ngon",
+    "amount": 5.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Đường phèn",
+    "amount": 3.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Ớt trái",
+    "amount": 2.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Tiêu hạt",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Cắt thịt khối vuông 4 – 5 cm, chần sơ nước sôi. Ướp với hành tỏi, 3 thìa nước mắm, 1 thìa đường, tiêu 30 phút. Luộc chín trứng, bóc vỏ.",
+   "Thắng 2 thìa đường thành màu cánh gián, cho thịt vào đảo săn.",
+   "Đổ nước dừa ngập thịt, đun sôi hớt bọt rồi kho lửa nhỏ 45 phút. Cho trứng và 2 thìa nước mắm còn lại vào kho thêm 25 phút cho thịt mềm rục."
+  ]
+ },
+ {
+  "n": 6,
+  "title": "Canh Cua Đồng Rau Đay Mồng Tơi",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 35,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 180,
+  "calorieUnit": "bát",
+  "description": "Canh Cua Đồng Rau Đay Mồng Tơi - 4 người, nấu khoảng 35 phút.",
+  "image": "/recipes/06.jpg",
+  "ingredients": [
+   {
+    "name": "Cua đồng tươi",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Rau mồng tơi",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Rau đay",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Mướp hương",
+    "amount": 1.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Hành tím",
+    "amount": 2.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Muối",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Hạt nêm",
+    "amount": 1.5,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Dầu ăn",
+    "amount": 1.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Cua đồng làm sạch, bóc mai khêu gạch để riêng, phần thân giã/xay nhuyễn với chút muối rồi lọc lấy 1.2 lít nước cua.",
+   "Phi thơm hành tím, xào nhanh gạch cua cho thơm rồi múc ra bát.",
+   "Đun nồi nước cua trên lửa vừa, khuấy nhẹ tay đến khi gần sôi thì dừng để gạch đóng tảng nổi lên. Gạt nhẹ gạch sang một bên, thả rau đay, mồng tơi, mướp thái nhỏ vào nấu chín tới, nêm gia vị và rưới gạch cua xào lên mặt."
+  ]
+ },
+ {
+  "n": 7,
+  "title": "Cà Pháo Muối Xổi / Muối Nén",
+  "group": "Món Việt",
+  "servings": 6,
+  "servingUnit": "người",
+  "cookTime": 20,
+  "timeNote": "+2 ngày ủ",
+  "difficulty": "easy",
+  "calories": 45,
+  "calorieUnit": "phần",
+  "description": "Cà Pháo Muối Xổi / Muối Nén - 6 người, nấu khoảng 20 phút (+2 ngày ủ).",
+  "image": "/recipes/07.jpg",
+  "ingredients": [
+   {
+    "name": "Cà pháo tươi",
+    "amount": 500.0,
+    "unit": "g"
+   },
+   {
+    "name": "Muối hạt",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường",
+    "amount": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước đun sôi để nguội",
+    "amount": 1.0,
+    "unit": "lít"
+   },
+   {
+    "name": "Riềng thái lát",
+    "amount": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tỏi cắt lát",
+    "amount": 4.0,
+    "unit": "tép"
+   },
+   {
+    "name": "Ớt tươi",
+    "amount": 3.0,
+    "unit": "quả"
+   }
+  ],
+  "steps": [
+   "Phơi héo cà pháo 2 – 3 tiếng ngoài nắng nhẹ. Cắt bỏ cuống (không cắt sát thịt cà), ngâm ngay vào thau nước muối loãng pha chút chanh 20 phút cho hết nhựa rồi rửa sạch, để ráo.",
+   "Hòa tan 50 g muối hạt và 20 g đường vào 1 lít nước ấm khoảng 40°C.",
+   "Xếp cà xen kẽ riềng, tỏi, ớt vào hũ thủy tinh sạch. Đổ nước muối ngập mặt cà, dùng vỉ nén chặt để cà không nổi lên mặt nước. Sau 2 – 3 ngày cà chua giòn là ăn được."
+  ]
+ },
+ {
+  "n": 8,
+  "title": "Đậu Phụ Nhồi Thịt Sốt Cà Chua",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 35,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 360,
+  "calorieUnit": "phần",
+  "description": "Đậu Phụ Nhồi Thịt Sốt Cà Chua - 4 người, nấu khoảng 35 phút.",
+  "image": "/recipes/08.jpg",
+  "ingredients": [
+   {
+    "name": "Đậu phụ trắng",
+    "amount": 4.0,
+    "unit": "bìa lớn"
+   },
+   {
+    "name": "Thịt nạc vai xay",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Mộc nhĩ ngâm nở băm nhỏ",
+    "amount": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hành tím băm",
+    "amount": 2.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Cà chua chín",
+    "amount": 3.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Hành lá",
+    "amount": 3.0,
+    "unit": "nhánh"
+   },
+   {
+    "name": "Nước mắm",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Hạt nêm & tiêu",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Trộn thịt xay với mộc nhĩ, hành tím, 1/2 phần ruột đậu khoét ra, 1 thìa nước mắm, tiêu.",
+   "Cắt đôi bìa đậu, khoét nhẹ lòng và nhồi đầy hỗn hợp thịt vào. Chiên vàng đều các mặt đậu (đặt mặt có thịt xuống trước).",
+   "Xào nhuyễn cà chua với hành tím, thêm 150 ml nước, 1 thìa nước mắm và chút đường. Cho đậu vào om lửa nhỏ 10 phút cho thấm sốt, rắc hành lá."
+  ]
+ },
+ {
+  "n": 9,
+  "title": "Sườn Xào Chua Ngọt",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 40,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 480,
+  "calorieUnit": "phần",
+  "description": "Sườn Xào Chua Ngọt - 4 người, nấu khoảng 40 phút.",
+  "image": "/recipes/09.jpg",
+  "ingredients": [
+   {
+    "name": "Sườn non heo",
+    "amount": 600.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột năng",
+    "amount": 2.0,
+    "unit": "thìa canh"
+   },
+   {
+    "name": "Tỏi băm",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Hành lá",
+    "amount": 2.0,
+    "unit": "nhánh"
+   },
+   {
+    "name": "Giấm gạo hoặc nước cốt chanh",
+    "amount": 3.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Đường",
+    "amount": 3.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nước mắm",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Tương cà",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nước lọc",
+    "amount": 5.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Chặt sườn miếng vừa ăn, chần nước sôi 3 phút rồi rửa sạch. Áo mỏng bột năng rồi chiên vàng giòn hai mặt, vớt ra giấy thấm dầu.",
+   "Pha hỗn hợp sốt gồm nước mắm, đường, giấm, tương cà và nước lọc khuấy tan.",
+   "Phi thơm tỏi, đổ bát sốt vào đun sôi lăn tăn rồi trút sườn vào đảo đều lửa nhỏ đến khi sốt kẹo bóng bám quanh miếng sườn. Rắc hành lá và mè rang."
+  ]
+ },
+ {
+  "n": 10,
+  "title": "Cá Kho Tộ",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 50,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 420,
+  "calorieUnit": "phần",
+  "description": "Cá Kho Tộ - 4 người, nấu khoảng 50 phút.",
+  "image": "/recipes/10.jpg",
+  "ingredients": [
+   {
+    "name": "Cá basa hoặc cá lóc cắt khúc",
+    "amount": 600.0,
+    "unit": "g"
+   },
+   {
+    "name": "Thịt ba chỉ thái miếng",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước màu dừa",
+    "amount": 1.5,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nước mắm ngon",
+    "amount": 4.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Đường",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nước dừa tươi",
+    "amount": 200.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Hành tỏi băm",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Tiêu hạt",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Ớt tươi",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Hành lá",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Rửa sạch cá với muối và chanh cho hết nhớt. Ướp cá và ba chỉ với nước mắm, đường, nước màu, hành tỏi băm, tiêu trong 30 phút.",
+   "Xếp thịt ba chỉ lót đáy nồi đất (tộ), đặt cá lên trên, đun lửa vừa 5 phút cho săn cá.",
+   "Đổ nước dừa tươi xăm xắp mặt cá, hạ lửa liu riu kho 30 – 35 phút đến khi nước kho sánh kẹo, thịt cá chắc đậm đà. Rắc tiêu xay, ớt và đầu hành lá."
+  ]
+ },
+ {
+  "n": 11,
+  "title": "Giò Trứng (Giò Hoa Ngũ Sắc)",
+  "group": "Món Việt",
+  "servings": 6,
+  "servingUnit": "người",
+  "cookTime": 60,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 310,
+  "calorieUnit": "phần",
+  "description": "Giò Trứng (Giò Hoa Ngũ Sắc) - 6 người, nấu khoảng 60 phút.",
+  "image": "/recipes/11.jpg",
+  "ingredients": [
+   {
+    "name": "Giò sống",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Trứng gà",
+    "amount": 4.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Nấm hương khô",
+    "amount": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "Mộc nhĩ",
+    "amount": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "Cà rốt thái hạt lựu",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đậu Hà Lan",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước mắm",
+    "amount": 1.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Tiêu xay",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Đánh tan 4 quả trứng với chút muối, tráng thành 2 tấm trứng thật mỏng.",
+   "Ngâm nở nấm hương, mộc nhĩ thái nhỏ; chần sơ cà rốt và đậu Hà Lan. Trộn đều tất cả vào giò sống cùng nước mắm và tiêu.",
+   "Trải màng bọc thực phẩm, đặt lá trứng lên trên, phết đều lớp giò sống ngũ sắc rồi cuộn thật chặt tay như cuộn sushi. Hấp cách thủy 35 – 40 phút, để nguội rồi cắt khoanh tròn đẹp mắt."
+  ]
+ },
+ {
+  "n": 12,
+  "title": "Vịt Om Sấu",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 60,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 540,
+  "calorieUnit": "phần",
+  "description": "Vịt Om Sấu - 4 người, nấu khoảng 60 phút.",
+  "image": "/recipes/12.jpg",
+  "ingredients": [
+   {
+    "name": "Thịt vịt",
+    "amount": 1.0,
+    "unit": "kg"
+   },
+   {
+    "name": "Sấu xanh cạo vỏ",
+    "amount": 8.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Khoai sọ gọt vỏ",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước dừa tươi",
+    "amount": 500.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Sả đập dập",
+    "amount": 4.0,
+    "unit": "cây"
+   },
+   {
+    "name": "Hành tỏi gừng băm",
+    "amount": 3.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Rau ngổ & mùi tàu",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước mắm",
+    "amount": 3.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Hạt nêm",
+    "amount": 1.5,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Khử mùi vịt bằng muối và gừng rượu, chặt miếng vừa ăn. Ướp vịt với hành tỏi gừng, sả băm, nước mắm, hạt nêm trong 30 phút.",
+   "Phi thơm hành sả, xào săn thịt vịt rồi đổ nước dừa tươi và 500 ml nước lọc vào đun sôi, thả sấu vào om lửa nhỏ 25 phút.",
+   "Dầm nhẹ vài quả sấu cho ra vị chua thanh, cho khoai sọ vào om tiếp 15 phút đến khi khoai bở, vịt mềm. Rắc mùi tàu, rau ngổ, ăn kèm bún tươi."
+  ]
+ },
+ {
+  "n": 13,
+  "title": "Nem Rán (Chả Giò)",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 50,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 390,
+  "calorieUnit": "4 chiếc",
+  "description": "Nem Rán (Chả Giò) - 4 người, nấu khoảng 50 phút.",
+  "image": "/recipes/13.jpg",
+  "ingredients": [
+   {
+    "name": "Thịt nạc vai xay",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tôm tươi băm",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Miến dong ngâm cắt khúc",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Mộc nhĩ & nấm hương",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Cà rốt & củ đậu bào sợi",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Giá đỗ",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Trứng gà",
+    "amount": 2.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Bánh đa nem",
+    "amount": 25.0,
+    "unit": "lá"
+   },
+   {
+    "name": "Hành lá",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Tiêu",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Nước mắm",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Vắt ráo nước củ đậu và cà rốt. Trộn đều thịt, tôm, miến, nấm, rau củ, trứng gà, 1 thìa nước mắm và tiêu xay làm nhân.",
+   "Trải bánh đa nem (phết nhẹ chút nước pha giấm hoặc bia cho giòn), múc nhân vào cuốn chặt tay thành cuốn tròn đều.",
+   "Chiên ngập dầu lần 1 ở lửa vừa cho chín nhân, vớt ra để nguội bớt rồi chiên lần 2 ở lửa lớn 2 phút cho vỏ vàng giòn rụm. Chấm nước mắm chua ngọt tỏi ớt."
+  ]
+ },
+ {
+  "n": 14,
+  "title": "Bò Sốt Vang",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 90,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 470,
+  "calorieUnit": "phần",
+  "description": "Bò Sốt Vang - 4 người, nấu khoảng 90 phút.",
+  "image": "/recipes/14.jpg",
+  "ingredients": [
+   {
+    "name": "Bắp bò hoặc dẻ sườn bò",
+    "amount": 700.0,
+    "unit": "g"
+   },
+   {
+    "name": "Rượu vang đỏ",
+    "amount": 100.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Cà chua",
+    "amount": 3.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Khoai tây",
+    "amount": 2.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Cà rốt",
+    "amount": 1.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Ngũ vị hương",
+    "amount": 0.5,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Quế, hồi",
+    "amount": 1,
+    "unit": "nhánh quế + 2 hoa hồi"
+   },
+   {
+    "name": "Gừng tỏi băm",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Bột năng",
+    "amount": 1.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Cắt bò khối vuông 3 cm, chần sơ nước sôi. Ướp bò với rượu vang đỏ, ngũ vị hương, gừng tỏi, 1 thìa dầu hào, muối tiêu trong 30 phút.",
+   "Xào nhuyễn cà chua tạo màu, cho thịt bò vào xào săn. Đổ nước ngập thịt cùng quế, hồi, hầm lửa nhỏ 50 phút.",
+   "Cho khoai tây, cà rốt cắt khúc vào hầm thêm 15 phút cho mềm. Hòa tan bột năng với chút nước đổ vào tạo độ sánh nhẹ. Ăn nóng kèm bánh mì hoặc cơm."
+  ]
+ },
+ {
+  "n": 15,
+  "title": "Bún Riêu Cua",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 55,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 480,
+  "calorieUnit": "bát",
+  "description": "Bún Riêu Cua - 4 người, nấu khoảng 55 phút.",
+  "image": "/recipes/15.jpg",
+  "ingredients": [
+   {
+    "name": "Cua đồng",
+    "amount": 500.0,
+    "unit": "g"
+   },
+   {
+    "name": "Cà chua bổ múi cau",
+    "amount": 4.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Đậu phụ rán vàng",
+    "amount": 3.0,
+    "unit": "bìa"
+   },
+   {
+    "name": "Giò tai hoặc thịt bò",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Giấm bỗng",
+    "amount": 4.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Mắm tôm",
+    "amount": 1.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Bún tươi",
+    "amount": 800.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hành khô phi",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Rau sống (xà lách, hoa chuối, kinh giới)",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Lọc cua đồng lấy 2 lít nước, đun lửa vừa cho gạch cua đóng tảng rồi vớt nhẹ riêu ra bát.",
+   "Xào cà chua với hành tím và gạch cua tạo màu đỏ đẹp, trút vào nồi nước dùng cùng giấm bỗng và mắm tôm.",
+   "Thả đậu phụ rán vào đun sôi 5 phút, nêm gia vị vừa ăn. Xếp bún, riêu cua, đậu phụ, giò tai, hành phi vào bát rồi chan nước dùng chua thanh."
+  ]
+ },
+ {
+  "n": 16,
+  "title": "Bún Thang",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 90,
+  "timeNote": "",
+  "difficulty": "hard",
+  "calories": 460,
+  "calorieUnit": "bát",
+  "description": "Bún Thang - 4 người, nấu khoảng 90 phút.",
+  "image": "/recipes/16.jpg",
+  "ingredients": [
+   {
+    "name": "Gà ta",
+    "amount": 0.5,
+    "unit": "con ~700 g"
+   },
+   {
+    "name": "Xương ống heo",
+    "amount": 500.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tôm khô",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Giò lụa",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Trứng gà",
+    "amount": 3.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Củ cải khô ngâm chua ngọt",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nấm hương",
+    "amount": 10.0,
+    "unit": "tai"
+   },
+   {
+    "name": "Bún sợi nhỏ",
+    "amount": 800.0,
+    "unit": "g"
+   },
+   {
+    "name": "Rau răm",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Hành lá",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Mắm tôm",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Tinh dầu cà cuống (tùy chọn)",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Ninh xương heo, gà và tôm khô trong 1.5 giờ để lấy nước dùng trong ngọt. Vớt gà xé sợi, giữ lại nấm hương nấu chung nước dùng.",
+   "Tráng trứng thật mỏng thái chỉ; giò lụa thái chỉ; củ cải khô bóp chua ngọt.",
+   "Chần bún, xếp các nguyên liệu thành từng góc màu sắc hài hòa (gà xé, trứng, giò, củ cải, nấm hương, rau răm), chan nước dùng thật nóng."
+  ]
+ },
+ {
+  "n": 17,
+  "title": "Bún Ốc",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 50,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 430,
+  "calorieUnit": "bát",
+  "description": "Bún Ốc - 4 người, nấu khoảng 50 phút.",
+  "image": "/recipes/17.jpg",
+  "ingredients": [
+   {
+    "name": "Ốc nhồi hoặc ốc vặn",
+    "amount": 1.5,
+    "unit": "kg"
+   },
+   {
+    "name": "Xương ống heo",
+    "amount": 500.0,
+    "unit": "g"
+   },
+   {
+    "name": "Cà chua",
+    "amount": 4.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Giấm bỗng",
+    "amount": 5.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Đậu phụ rán",
+    "amount": 2.0,
+    "unit": "bìa"
+   },
+   {
+    "name": "Bún tươi",
+    "amount": 800.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tía tô",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Hành lá",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Ớt chưng",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Ngâm ốc nước vo gạo với ớt cho sạch nhớt, luộc sơ với sả rồi khêu lấy ruột, bóp sạch với muối và giấm. Lọc giữ lại nước luộc ốc.",
+   "Ninh xương ống 1 giờ, hòa cùng nước luộc ốc. Xào cà chua với hành tím trút vào nồi nước dùng, thêm giấm bỗng và nêm gia vị.",
+   "Xào nhanh ruột ốc với hành phi và chút nước mắm cho đậm. Xếp bún, ốc, đậu phụ, tía tô thái nhỏ rồi chan nước dùng chua dịu."
+  ]
+ },
+ {
+  "n": 18,
+  "title": "Bún Cá",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 50,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 470,
+  "calorieUnit": "bát",
+  "description": "Bún Cá - 4 người, nấu khoảng 50 phút.",
+  "image": "/recipes/18.jpg",
+  "ingredients": [
+   {
+    "name": "Cá rô phi hoặc cá trắm",
+    "amount": 1.0,
+    "unit": "kg"
+   },
+   {
+    "name": "Xương heo",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Cà chua",
+    "amount": 3.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Dứa chín",
+    "amount": 0.25,
+    "unit": "quả"
+   },
+   {
+    "name": "Rau cần nước hoặc cải ngọt",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bún tươi",
+    "amount": 800.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột chiên giòn",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Thì là",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Hành lá",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Gừng",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Giấm bỗng",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Lọc phi lê cá, phần đầu và xương cá đem ninh cùng xương heo và gừng nướng 45 phút rồi lọc lấy nước dùng trong.",
+   "Thái miếng thịt cá, ướp tiêu, nghệ, hạt nêm rồi lăn qua bột chiên giòn, chiên vàng ruộm.",
+   "Xào cà chua và dứa cho vào nồi nước dùng, nêm gia vị và giấm bỗng. Chần bún và rau cần, xếp cá chiên giòn, thì là lên trên rồi chan nước dùng."
+  ]
+ },
+ {
+  "n": 19,
+  "title": "Bánh Canh Cua / Giò Heo",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 60,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 540,
+  "calorieUnit": "bát",
+  "description": "Bánh Canh Cua / Giò Heo - 4 người, nấu khoảng 60 phút.",
+  "image": "/recipes/19.jpg",
+  "ingredients": [
+   {
+    "name": "Bánh canh bột lọc hoặc bột gạo",
+    "amount": 800.0,
+    "unit": "g"
+   },
+   {
+    "name": "Thịt cua bể gỡ sẵn",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Chân giò heo",
+    "amount": 500.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tôm tươi",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Trứng cút luộc",
+    "amount": 12.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Dầu màu điều",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Bột năng",
+    "amount": 3.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Hành ngò",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Tiêu",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Ninh chân giò heo 45 phút cho mềm lấy nước dùng. Phi thơm hành tỏi với dầu màu điều, xào sơ tôm và thịt cua.",
+   "Đun sôi nước dùng, thả bánh canh và trứng cút vào. Hòa bột năng với nước lạnh đổ từ từ vào khuấy đều đến khi nước dùng hơi sánh.",
+   "Nêm nước mắm, đường phèn, hạt nêm. Múc ra tô, xếp chân giò, tôm, thịt cua, hành ngò và rắc thật nhiều tiêu xay."
+  ]
+ },
+ {
+  "n": 20,
+  "title": "Bánh Đa Cua Hải Phòng",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 55,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 510,
+  "calorieUnit": "bát",
+  "description": "Bánh Đa Cua Hải Phòng - 4 người, nấu khoảng 55 phút.",
+  "image": "/recipes/20.jpg",
+  "ingredients": [
+   {
+    "name": "Bánh đa đỏ Hải Phòng",
+    "amount": 600.0,
+    "unit": "g"
+   },
+   {
+    "name": "Cua đồng",
+    "amount": 500.0,
+    "unit": "g"
+   },
+   {
+    "name": "Chả lá lốt",
+    "amount": 8.0,
+    "unit": "cuốn"
+   },
+   {
+    "name": "Chả cá thu",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tôm tươi",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Rau muống chẻ & rau rút",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Cà chua",
+    "amount": 3.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Hành phi",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Mỡ hành",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Lọc cua đồng nấu lấy riêu cua và nước dùng. Xào cà chua với gạch cua tạo màu rồi đổ vào nồi nước dùng.",
+   "Chần chín rau muống, rau rút và bánh đa đỏ (ngâm bánh đa khô trước 15 phút).",
+   "Xếp bánh đa, rau, riêu cua, chả lá lốt, chả cá, tôm luộc, hành phi vào tô rồi chan nước dùng cua ngọt thanh."
+  ]
+ },
+ {
+  "n": 21,
+  "title": "Xôi Xéo",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 60,
+  "timeNote": "+ngâm gạo",
+  "difficulty": "medium",
+  "calories": 480,
+  "calorieUnit": "gói",
+  "description": "Xôi Xéo - 4 người, nấu khoảng 60 phút (+ngâm gạo).",
+  "image": "/recipes/21.jpg",
+  "ingredients": [
+   {
+    "name": "Gạo nếp cái hoa vàng",
+    "amount": 500.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đậu xanh cà vỏ",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột nghệ",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Hành tím thái lát",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Mỡ gà hoặc dầu ăn",
+    "amount": 100.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Muối",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Ngâm gạo nếp với nước pha bột nghệ 6 tiếng, xóc chút muối rồi đồ chín 2 lần cho hạt xôi dẻo bóng.",
+   "Ngâm đậu xanh 3 tiếng, hấp chín mềm, giã nhuyễn mịn rồi nắm chặt thành khối tròn.",
+   "Phi vàng giòn hành tím với mỡ gà, giữ lại phần mỡ hành. Khi ăn, đơm xôi nóng, dùng dao sắc thái mỏng đậu xanh phủ kín mặt xôi, rưới mỡ gà và rắc hành phi giòn."
+  ]
+ },
+ {
+  "n": 22,
+  "title": "Xôi Khúc (Bánh Khúc)",
+  "group": "Món Việt",
+  "servings": 6,
+  "servingUnit": "người",
+  "cookTime": 90,
+  "timeNote": "",
+  "difficulty": "hard",
+  "calories": 420,
+  "calorieUnit": "chiếc",
+  "description": "Xôi Khúc (Bánh Khúc) - 6 người, nấu khoảng 90 phút.",
+  "image": "/recipes/22.jpg",
+  "ingredients": [
+   {
+    "name": "Gạo nếp ngâm",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột gạo nếp",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá khúc tươi hoặc cải bó xôi",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đậu xanh cà vỏ",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Thịt ba chỉ thái hạt lựu",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tiêu xay",
+    "amount": 2.0,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Hành tím băm",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Muối",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Nước mắm",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Luộc lá khúc xay nhuyễn lọc lấy nước trộn với bột gạo nếp nhào thành khối dẻo mịn làm vỏ.",
+   "Hấp chín đậu xanh giã nhuyễn. Xào thịt ba chỉ với hành tím, nước mắm và thật nhiều tiêu đen. Nắm đậu xanh bọc lấy nhân thịt bên trong.",
+   "Dàn mỏng vỏ bột bọc kín viên nhân, lăn đều qua gạo nếp đã ngâm rồi xếp vào xửng hấp 40 phút cho chín dẻo thơm."
+  ]
+ },
+ {
+  "n": 23,
+  "title": "Cơm Tấm Sườn Bì Chả",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 75,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 680,
+  "calorieUnit": "đĩa",
+  "description": "Cơm Tấm Sườn Bì Chả - 4 người, nấu khoảng 75 phút.",
+  "image": "/recipes/23.jpg",
+  "ingredients": [
+   {
+    "name": "Gạo tấm",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Sườn cốt lết",
+    "amount": 4.0,
+    "unit": "miếng ~600 g"
+   },
+   {
+    "name": "Bì heo trộn thính",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Trứng vịt",
+    "amount": 3.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Thịt xay",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nấm mèo & bún tàu",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Sữa đặc",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Mật ong",
+    "amount": 1.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Dầu hào",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nước mắm",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Hành lá & dầu ăn",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Đồ chua",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Ướp sườn với sữa đặc, mật ong, dầu hào, nước mắm, tỏi sả 2 tiếng rồi nướng 180°C trong 20 phút.",
+   "Trộn thịt xay, nấm mèo, bún tàu với 2 trứng và 1 lòng trắng, hấp 25 phút; phết lòng đỏ lên mặt hấp thêm 5 phút làm chả trứng.",
+   "Nấu cơm tấm tơi hạt, rưới mỡ hành, xếp sườn nướng, bì, chả trứng, đồ chua và ăn kèm nước mắm chua ngọt kẹo."
+  ]
+ },
+ {
+  "n": 24,
+  "title": "Gỏi Cuốn Tôm Thịt",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 30,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 180,
+  "calorieUnit": "2 cuốn",
+  "description": "Gỏi Cuốn Tôm Thịt - 4 người, nấu khoảng 30 phút.",
+  "image": "/recipes/24.jpg",
+  "ingredients": [
+   {
+    "name": "Bánh tráng mỏng",
+    "amount": 16.0,
+    "unit": "lá"
+   },
+   {
+    "name": "Tôm sú",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Ba chỉ heo",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bún tươi",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Xà lách",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Rau thơm",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Lá hẹ",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tương đen",
+    "amount": 4.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Bơ đậu phộng",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Đậu phộng rang",
+    "amount": 30.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Luộc chín thịt ba chỉ thái lát mỏng; luộc tôm bóc vỏ chẻ đôi dọc thân.",
+   "Nấu sốt chấm từ tương đen, bơ đậu phộng, 100 ml nước, 1 thìa đường, rắc đậu phộng rang và ớt.",
+   "Nhúng mềm bánh tráng, xếp rau, bún, thịt, tôm và lá hẹ rồi cuốn chặt tay."
+  ]
+ },
+ {
+  "n": 25,
+  "title": "Bánh Chưng",
+  "group": "Món Việt",
+  "servings": 10,
+  "servingUnit": "người",
+  "cookTime": 600,
+  "timeNote": "luộc",
+  "difficulty": "hard",
+  "calories": 350,
+  "calorieUnit": "miếng (1/8 bánh)",
+  "description": "Bánh Chưng - 10 người, nấu khoảng 10 giờ (luộc).",
+  "image": "/recipes/25.jpg",
+  "ingredients": [
+   {
+    "name": "Gạo nếp cái hoa vàng",
+    "amount": 1.0,
+    "unit": "kg"
+   },
+   {
+    "name": "Đậu xanh cà vỏ",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Thịt ba chỉ nhiều mỡ",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá dong tươi",
+    "amount": 16.0,
+    "unit": "lá"
+   },
+   {
+    "name": "Dây lạt mềm",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Muối",
+    "amount": 1.5,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Tiêu đen",
+    "amount": 2.0,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Ngâm gạo nếp 8 tiếng, vo sạch xóc muối. Ngâm đậu xanh 4 tiếng, đồ chín giã nhuyễn. Ướp ba chỉ cắt miếng dài với muối và thật nhiều tiêu.",
+   "Xếp 4 lá dong vào khuôn vuông, đổ lần lượt: 1 lớp gạo, 1 lớp đậu, thịt ba chỉ, 1 lớp đậu, 1 lớp gạo. Gấp lá vuông vức và buộc lạt chặt.",
+   "Xếp bánh ngập nước trong nồi lớn, luộc liên tục 8 – 10 tiếng (châm thêm nước sôi khi cạn). Vớt ra rửa sạch nhựa lá và ép vật nặng 4 tiếng cho bánh rền chặt."
+  ]
+ },
+ {
+  "n": 26,
+  "title": "Bánh Giày (Bánh Giầy Chả Lụa)",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 45,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 320,
+  "calorieUnit": "cặp",
+  "description": "Bánh Giày (Bánh Giầy Chả Lụa) - 4 người, nấu khoảng 45 phút.",
+  "image": "/recipes/26.jpg",
+  "ingredients": [
+   {
+    "name": "Bột gạo nếp mịn",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước ấm",
+    "amount": 260.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Dầu ăn",
+    "amount": 2.0,
+    "unit": "thìa canh"
+   },
+   {
+    "name": "Muối",
+    "amount": 0.5,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Chả lụa cắt lát dày",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá chuối cắt tròn",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Trộn bột nếp với muối, đổ từ từ nước ấm và 1 thìa dầu ăn vào nhào kỹ thành khối bột dẻo mịn không dính tay, để nghỉ 15 phút.",
+   "Chia bột thành 8 viên tròn, ấn dẹt nhẹ, đặt lên miếng lá chuối đã phết dầu ăn.",
+   "Hấp cách thủy trên lửa vừa khoảng 15 phút cho bánh chín trong dẻo. Kẹp lát chả lụa vào giữa 2 miếng bánh giày khi còn ấm."
+  ]
+ },
+ {
+  "n": 27,
+  "title": "Bánh Rán Mặn / Ngọt (Bánh Cam)",
+  "group": "Món Việt",
+  "servings": 5,
+  "servingUnit": "người",
+  "cookTime": 60,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 290,
+  "calorieUnit": "chiếc",
+  "description": "Bánh Rán Mặn / Ngọt (Bánh Cam) - 5 người, nấu khoảng 60 phút.",
+  "image": "/recipes/27.jpg",
+  "ingredients": [
+   {
+    "name": "Bột nếp",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột tẻ",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Khoai tây hấp nghiền mịn",
+    "amount": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước ấm",
+    "amount": 200.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Mè trắng",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường",
+    "amount": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "Dừa nạo",
+    "amount": 30.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Trộn bột nếp, bột tẻ, khoai tây nghiền (giúp bánh giòn xốp không nổ) và nước ấm nhào mịn, ủ 30 phút.",
+   "Sên nhân đậu xanh với đường và dừa nạo, vo viên tròn nhỏ.",
+   "Chia vỏ bột bọc kín nhân, lăn qua mè trắng. Chiên ngập dầu ở lửa nhỏ vừa, đảo đều tay đến khi bánh phồng căng vàng ruộm."
+  ]
+ },
+ {
+  "n": 28,
+  "title": "Bánh Cốm",
+  "group": "Món Việt",
+  "servings": 6,
+  "servingUnit": "người",
+  "cookTime": 60,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 260,
+  "calorieUnit": "chiếc",
+  "description": "Bánh Cốm - 6 người, nấu khoảng 60 phút.",
+  "image": "/recipes/28.jpg",
+  "ingredients": [
+   {
+    "name": "Cốm tươi hoặc cốm khô",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường cát trắng",
+    "amount": 120.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước cốt lá dứa",
+    "amount": 250.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Đậu xanh cà vỏ",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Dừa nạo sợi",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước hoa bưởi",
+    "amount": 0.5,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Dầu ăn",
+    "amount": 2.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Hấp chín đậu xanh, xay nhuyễn rồi sên lửa nhỏ cùng 60 g đường, dừa nạo và 1 thìa dầu ăn đến khi dẻo quánh, thêm nước hoa bưởi.",
+   "Ngâm cốm với nước lá dứa cho nở mềm. Đun tan 60 g đường với chút nước, cho cốm vào xào lửa nhỏ đến khi cốm dẻo trong, quện thành khối.",
+   "Trải màng bọc thực phẩm, dàn mỏng lớp cốm, đặt nhân đậu xanh vào giữa rồi bọc kín, gấp thành hình vuông phẳng đẹp."
+  ]
+ },
+ {
+  "n": 29,
+  "title": "Bánh Tét",
+  "group": "Món Việt",
+  "servings": 10,
+  "servingUnit": "người",
+  "cookTime": 480,
+  "timeNote": "luộc",
+  "difficulty": "hard",
+  "calories": 340,
+  "calorieUnit": "khoanh",
+  "description": "Bánh Tét - 10 người, nấu khoảng 8 giờ (luộc).",
+  "image": "/recipes/29.jpg",
+  "ingredients": [
+   {
+    "name": "Gạo nếp",
+    "amount": 1.0,
+    "unit": "kg"
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 200.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Nước lá dứa",
+    "amount": 100.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Đậu xanh cà vỏ",
+    "amount": 350.0,
+    "unit": "g"
+   },
+   {
+    "name": "Thịt ba chỉ",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá chuối hơ lửa mềm",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Dây lạt/dây nilon",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Muối",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Tiêu",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Ngâm gạo nếp 6 tiếng, xào sơ gạo với nước cốt dừa, nước lá dứa và 1 thìa muối cho hạt nếp thơm béo. Đồ chín đậu xanh giã mịn. Ướp ba chỉ với hành tím, muối, tiêu.",
+   "Trải 3 lớp lá chuối, dàn gạo nếp thành hình chữ nhật, xếp đậu xanh và thịt ba chỉ dọc giữa rồi cuộn tròn chặt tay, gấp kín 2 đầu và buộc dây dọc ngang thật chắc.",
+   "Luộc ngập nước 6 – 8 tiếng, vớt ra nhúng nước lạnh rồi treo lên cho ráo. Khi ăn cắt khoanh tròn bằng dây lạt."
+  ]
+ },
+ {
+  "n": 30,
+  "title": "Bánh Bột Lọc",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 55,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 310,
+  "calorieUnit": "phần",
+  "description": "Bánh Bột Lọc - 4 người, nấu khoảng 55 phút.",
+  "image": "/recipes/30.jpg",
+  "ingredients": [
+   {
+    "name": "Bột năng",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước sôi 100°C",
+    "amount": 220.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Tôm đất nhỏ",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Thịt ba chỉ thái nhỏ",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Dầu màu điều",
+    "amount": 1.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nước mắm",
+    "amount": 3.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Đường",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Tỏi ớt",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Mỡ hành",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Rim tôm và ba chỉ với dầu màu điều, 1.5 thìa nước mắm, 1 thìa đường và tiêu đến khi săn đỏ, cạn nước.",
+   "Chế từ từ nước thật sôi vào bột năng, dùng đũa khuấy đều rồi nhào nhanh tay thành khối bột dẻo mịn không dính.",
+   "Ngắt viên bột nhỏ, ấn dẹt, cho 1 con tôm và 1 miếng thịt vào giữa rồi gấp đôi miết chặt mép. Luộc bánh trong nước sôi đến khi nổi lên trong suốt, vớt ra thả nước lạnh rồi trộn mỡ hành, chấm nước mắm ớt."
+  ]
+ },
+ {
+  "n": 31,
+  "title": "Bánh Xèo",
+  "group": "Món Việt",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 45,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 440,
+  "calorieUnit": "cái",
+  "description": "Bánh Xèo - 4 người, nấu khoảng 45 phút.",
+  "image": "/recipes/31.jpg",
+  "ingredients": [
+   {
+    "name": "Bột bánh xèo",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 100.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Nước lọc hoặc bia",
+    "amount": 350.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Bột nghệ",
+    "amount": 0.5,
+    "unit": "thìa"
+   },
+   {
+    "name": "Hành lá cắt nhỏ",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Tôm tươi",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Thịt ba chỉ thái mỏng",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Giá đỗ",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Rau cải xanh & rau thơm",
+    "amount": 400.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Pha bột bánh xèo với nước cốt dừa, nước lọc/bia, bột nghệ và hành lá, để bột nghỉ 30 phút.",
+   "Làm nóng chảo với 1 thìa dầu ăn, xào sơ vài con tôm và lát thịt ba chỉ. Múc 1 vá bột tráng thật mỏng đều khắp chảo.",
+   "Rắc giá đỗ lên một nửa mặt bánh, đậy nắp 2 phút rồi mở nắp chiên lửa vừa đến khi viền bánh vàng giòn rụm, gấp đôi bánh lại. Cuốn rau sống chấm nước mắm chua ngọt."
+  ]
+ },
+ {
+  "n": 32,
+  "title": "Bánh Nếp (Bánh Ít Trần / Bánh Nếp Nhân Đậu)",
+  "group": "Món Việt",
+  "servings": 5,
+  "servingUnit": "người",
+  "cookTime": 50,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 250,
+  "calorieUnit": "chiếc",
+  "description": "Bánh Nếp (Bánh Ít Trần / Bánh Nếp Nhân Đậu) - 5 người, nấu khoảng 50 phút.",
+  "image": "/recipes/32.jpg",
+  "ingredients": [
+   {
+    "name": "Bột gạo nếp",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước ấm",
+    "amount": 240.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Muối",
+    "amount": 0.5,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Dầu ăn",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Tôm khô",
+    "amount": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "Mộc nhĩ",
+    "amount": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đậu xanh hấp chín",
+    "amount": 100.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Nhào bột nếp với nước ấm, muối và 1 thìa dầu ăn đến khi dẻo mịn, ủ 20 phút.",
+   "Xào thơm nhân thịt băm, tôm khô, mộc nhĩ, trộn cùng đậu xanh và tiêu, vo viên tròn.",
+   "Chia vỏ bột bọc kín nhân, đặt lên lá chuối phết dầu, hấp cách thủy 15 – 20 phút cho vỏ chín trong dẻo. Rưới mỡ hành và tôm cháy lên mặt nếu làm nhân mặn."
+  ]
+ },
+ {
+  "n": 33,
+  "title": "Bò Bít Tết (Beefsteak)",
+  "group": "Món Tây",
+  "servings": 2,
+  "servingUnit": "người",
+  "cookTime": 25,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 620,
+  "calorieUnit": "phần",
+  "description": "Bò Bít Tết (Beefsteak) - 2 người, nấu khoảng 25 phút.",
+  "image": "/recipes/33.jpg",
+  "ingredients": [
+   {
+    "name": "Thăn ngoại bò Ribeye dày 2.5 cm",
+    "amount": 2.0,
+    "unit": "miếng x 250 g"
+   },
+   {
+    "name": "Bơ lạt",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tỏi đập dập",
+    "amount": 4.0,
+    "unit": "tép"
+   },
+   {
+    "name": "Hương thảo Rosemary",
+    "amount": 2.0,
+    "unit": "nhánh"
+   },
+   {
+    "name": "Dầu ô liu",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Muối biển & tiêu đen xay thô",
+    "amount": 1.0,
+    "unit": "thìa cà phê mỗi loại"
+   }
+  ],
+  "steps": [
+   "Thấm thật khô miếng bò ở nhiệt độ phòng, rắc đều muối biển và tiêu đen hai mặt.",
+   "Áp chảo gang nóng già với dầu ô liu mỗi mặt 2 phút (độ chín Medium Rare).",
+   "Hạ lửa vừa, cho bơ, tỏi, hương thảo vào nghiêng chảo rưới bơ liên tục lên thịt 1 phút. Cho thịt nghỉ 5 phút trước khi cắt lát."
+  ]
+ },
+ {
+  "n": 34,
+  "title": "Sườn Nướng BBQ (BBQ Ribs)",
+  "group": "Món Tây",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 150,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 690,
+  "calorieUnit": "phần",
+  "description": "Sườn Nướng BBQ (BBQ Ribs) - 4 người, nấu khoảng 2 giờ 30 phút.",
+  "image": "/recipes/34.jpg",
+  "ingredients": [
+   {
+    "name": "Dẻ sườn heo nguyên tảng",
+    "amount": 1.2,
+    "unit": "kg"
+   },
+   {
+    "name": "Sốt BBQ",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường nâu",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Bột ớt Paprika",
+    "amount": 1.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Bột tỏi & bột hành",
+    "amount": 1.0,
+    "unit": "thìa mỗi loại"
+   },
+   {
+    "name": "Muối tiêu",
+    "amount": 1.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Mật ong",
+    "amount": 2.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Lột màng trắng mặt sau sườn. Trộn gia vị khô (đường nâu, Paprika, bột tỏi, bột hành, muối tiêu) xát đều hai mặt sườn, ướp 1 giờ.",
+   "Bọc kín sườn bằng giấy bạc, nướng chậm trong lò ở 150°C trong 2 giờ cho thịt mềm rục.",
+   "Mở giấy bạc, phết dày sốt BBQ pha mật ong lên mặt sườn, tăng nhiệt lên 210°C nướng thêm 12 – 15 phút cho sốt keo bóng xém cạnh."
+  ]
+ },
+ {
+  "n": 35,
+  "title": "Cá Hồi Áp Chảo (Pan-seared Salmon)",
+  "group": "Món Tây",
+  "servings": 2,
+  "servingUnit": "người",
+  "cookTime": 20,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 490,
+  "calorieUnit": "phần",
+  "description": "Cá Hồi Áp Chảo (Pan-seared Salmon) - 2 người, nấu khoảng 20 phút.",
+  "image": "/recipes/35.jpg",
+  "ingredients": [
+   {
+    "name": "Phi lê cá hồi còn da",
+    "amount": 2.0,
+    "unit": "miếng x 200 g"
+   },
+   {
+    "name": "Bơ lạt",
+    "amount": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "Chanh vàng",
+    "amount": 1.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Tỏi băm",
+    "amount": 2.0,
+    "unit": "tép"
+   },
+   {
+    "name": "Măng tây xanh",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Dầu ô liu",
+    "amount": 1.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Muối",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Tiêu",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Thì là tươi",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Thấm khô cá hồi, ướp muối tiêu. Áp chảo mặt da trước trên lửa vừa 4 phút cho da giòn rụm rồi lật mặt còn lại áp thêm 2 – 3 phút, vớt ra đĩa.",
+   "Hạ lửa nhỏ, phi thơm bơ và tỏi băm, thêm 2 thìa nước cốt chanh vàng và đảo nhanh măng tây trong 2 phút.",
+   "Xếp cá lên trên măng tây (mặt da hướng lên), rưới sốt bơ chanh và trang trí thì là."
+  ]
+ },
+ {
+  "n": 36,
+  "title": "Gà Nướng Kiểu Pháp / Mỹ (Roast Chicken)",
+  "group": "Món Tây",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 80,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 560,
+  "calorieUnit": "phần",
+  "description": "Gà Nướng Kiểu Pháp / Mỹ (Roast Chicken) - 4 người, nấu khoảng 80 phút.",
+  "image": "/recipes/36.jpg",
+  "ingredients": [
+   {
+    "name": "Gà nguyên con",
+    "amount": 1.5,
+    "unit": "kg"
+   },
+   {
+    "name": "Bơ lạt mềm",
+    "amount": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "Chanh vàng",
+    "amount": 1.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Tỏi",
+    "amount": 1.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Cỏ xạ hương Thyme & hương thảo",
+    "amount": 4.0,
+    "unit": "nhánh"
+   },
+   {
+    "name": "Khoai tây bi",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Cà rốt",
+    "amount": 2.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Dầu ô liu",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Muối biển",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Tiêu đen",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Thấm khô gà. Trộn bơ mềm với tỏi băm, lá thơm băm nhỏ, muối tiêu rồi phết đều cả bên ngoài và dưới lớp da ức gà. Nhét chanh cắt đôi và tỏi vào bụng gà.",
+   "Xếp khoai tây và cà rốt trộn dầu ô liu xuống đáy khay, đặt gà lên trên.",
+   "Nướng ở 200°C trong 60 – 70 phút (rưới nước mỡ gà lên da mỗi 20 phút) đến khi da vàng giòn. Để gà nghỉ 10 phút trước khi chặt."
+  ]
+ },
+ {
+  "n": 37,
+  "title": "Bò Hầm Rượu Vang (Beef Bourguignon)",
+  "group": "Món Tây",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 150,
+  "timeNote": "",
+  "difficulty": "hard",
+  "calories": 610,
+  "calorieUnit": "phần",
+  "description": "Bò Hầm Rượu Vang (Beef Bourguignon) - 4 người, nấu khoảng 2 giờ 30 phút.",
+  "image": "/recipes/37.jpg",
+  "ingredients": [
+   {
+    "name": "Thịt nạm hoặc thăn vai bò cắt khối",
+    "amount": 800.0,
+    "unit": "g"
+   },
+   {
+    "name": "Ba chỉ xông khói",
+    "amount": 120.0,
+    "unit": "g"
+   },
+   {
+    "name": "Rượu vang đỏ Burgundy",
+    "amount": 500.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Nước dùng bò",
+    "amount": 300.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Cà rốt",
+    "amount": 2.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Hành tây bi",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nấm mỡ",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Sốt cà chua đặc Tomato Paste",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Bột mì",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Bơ lạt",
+    "amount": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "Cỏ xạ hương & lá nguyệt quế",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Chiên giòn ba chỉ xông khói vớt ra; dùng mỡ đó áp chảo cháy cạnh từng mẻ thịt bò.",
+   "Xào cà rốt, hành tây, tỏi với sốt cà chua đặc, rắc bột mì đảo đều rồi cho bò, rượu vang đỏ, nước dùng và thảo mộc vào hầm lửa nhỏ (hoặc lò 160°C) trong 2 giờ.",
+   "Xào thơm nấm mỡ và hành bi với bơ lạt, trút vào nồi hầm thêm 15 phút cho sốt sánh mượt. Dùng kèm khoai tây nghiền hoặc bánh mì Baguette."
+  ]
+ },
+ {
+  "n": 38,
+  "title": "Mì Ý Xốt Bò Băm (Spaghetti Bolognese)",
+  "group": "Món Tây",
+  "servings": 3,
+  "servingUnit": "người",
+  "cookTime": 45,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 560,
+  "calorieUnit": "phần",
+  "description": "Mì Ý Xốt Bò Băm (Spaghetti Bolognese) - 3 người, nấu khoảng 45 phút.",
+  "image": "/recipes/38.jpg",
+  "ingredients": [
+   {
+    "name": "Mì Spaghetti",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Thịt bò băm",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Cà chua nghiền hộp",
+    "amount": 400.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hành tây",
+    "amount": 0.5,
+    "unit": "củ"
+   },
+   {
+    "name": "Cà rốt",
+    "amount": 0.5,
+    "unit": "củ"
+   },
+   {
+    "name": "Cần tây",
+    "amount": 1.0,
+    "unit": "nhánh"
+   },
+   {
+    "name": "Tỏi băm",
+    "amount": 2.0,
+    "unit": "tép"
+   },
+   {
+    "name": "Rượu vang đỏ",
+    "amount": 50.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Dầu ô liu",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Lá Oregano khô",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Phô mai Parmesan",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Băm nhuyễn hành tây, cà rốt, cần tây, xào mềm với dầu ô liu và tỏi. Cho thịt bò băm vào đảo tơi cho săn.",
+   "Đổ rượu vang đỏ đun bay hơi cồn, thêm cà chua nghiền, Oregano, muối tiêu rồi đun nhỏ lửa 25 – 30 phút cho sốt sánh đậm.",
+   "Luộc mì chín tới (al dente), trộn cùng sốt bò băm và rắc phô mai Parmesan bào."
+  ]
+ },
+ {
+  "n": 39,
+  "title": "Mì Ý Xốt Kem Trứng (Spaghetti Carbonara)",
+  "group": "Món Tây",
+  "servings": 2,
+  "servingUnit": "người",
+  "cookTime": 20,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 580,
+  "calorieUnit": "phần",
+  "description": "Mì Ý Xốt Kem Trứng (Spaghetti Carbonara) - 2 người, nấu khoảng 20 phút.",
+  "image": "/recipes/39.jpg",
+  "ingredients": [
+   {
+    "name": "Mì Spaghetti",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Ba chỉ xông khói",
+    "amount": 120.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lòng đỏ trứng gà",
+    "amount": 3.0,
+    "unit": "cái"
+   },
+   {
+    "name": "Phô mai Parmesan bào mịn",
+    "amount": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tiêu đen mới xay",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Muối",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Luộc mì al dente, giữ lại 100 ml nước luộc mì. Đánh tan trứng với Parmesan và nhiều tiêu đen.",
+   "Chiên giòn thịt xông khói rồi tắt bếp. Cho mì nóng vào chảo đảo đều.",
+   "Khi chảo hạ bớt nhiệt, đổ hỗn hợp trứng phô mai và thêm từ từ nước luộc mì, đảo nhanh tay cho sốt bám kem mượt quanh sợi mì."
+  ]
+ },
+ {
+  "n": 40,
+  "title": "Mì Ý Xốt Hải Sản / Xốt Pesto",
+  "group": "Món Tây",
+  "servings": 2,
+  "servingUnit": "người",
+  "cookTime": 25,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 530,
+  "calorieUnit": "phần",
+  "description": "Mì Ý Xốt Hải Sản / Xốt Pesto - 2 người, nấu khoảng 25 phút.",
+  "image": "/recipes/40.jpg",
+  "ingredients": [
+   {
+    "name": "Mì Linguine hoặc Spaghetti",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tôm sú & mực tươi",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá húng quế Tây tươi",
+    "amount": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hạt thông hoặc hạt điều rang",
+    "amount": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "Phô mai Parmesan",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Dầu ô liu nguyên chất",
+    "amount": 80.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Tỏi",
+    "amount": 2.0,
+    "unit": "tép"
+   },
+   {
+    "name": "Nước cốt chanh",
+    "amount": 1.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Xay nhuyễn lá húng quế, hạt thông, Parmesan, tỏi, dầu ô liu và chút muối thành sốt Pesto xanh mướt.",
+   "Luộc mì al dente, giữ lại 50 ml nước luộc. Áp chảo nhanh tôm mực với dầu ô liu, tỏi và chút rượu trắng cho vừa chín tới.",
+   "Trộn mì nóng với sốt Pesto, chút nước luộc mì và hải sản, vắt thêm ít nước cốt chanh và rắc phô mai."
+  ]
+ },
+ {
+  "n": 41,
+  "title": "Pizza Margherita Cổ Điển",
+  "group": "Món Tây",
+  "servings": 2,
+  "servingUnit": "người",
+  "cookTime": 35,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 260,
+  "calorieUnit": "miếng",
+  "description": "Pizza Margherita Cổ Điển - 2 – 3 người, nấu khoảng 35 phút.",
+  "image": "/recipes/41.jpg",
+  "ingredients": [
+   {
+    "name": "Đế Pizza tươi 25 cm",
+    "amount": 1.0,
+    "unit": "đế"
+   },
+   {
+    "name": "Cà chua nghiền hộp",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Phô mai Mozzarella tươi",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá húng quế Tây tươi",
+    "amount": 10.0,
+    "unit": "lá"
+   },
+   {
+    "name": "Dầu ô liu",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Tỏi băm",
+    "amount": 1.0,
+    "unit": "tép"
+   },
+   {
+    "name": "Oregano khô",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Muối",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Làm nóng lò ở 240°C. Trộn cà chua nghiền với 1 thìa dầu ô liu, tỏi, muối và Oregano.",
+   "Phết sốt cà chua lên đế bánh, xếp đều Mozzarella xé miếng và rưới dầu ô liu còn lại.",
+   "Nướng 10 – 12 phút cho viền phồng vàng và phô mai chảy xém, rải húng quế tươi lên trên."
+  ]
+ },
+ {
+  "n": 42,
+  "title": "Lasagna Bò Phô Mai",
+  "group": "Món Tây",
+  "servings": 6,
+  "servingUnit": "người",
+  "cookTime": 75,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 640,
+  "calorieUnit": "phần",
+  "description": "Lasagna Bò Phô Mai - 6 người, nấu khoảng 75 phút.",
+  "image": "/recipes/42.jpg",
+  "ingredients": [
+   {
+    "name": "Lá mì Lasagna",
+    "amount": 12.0,
+    "unit": "lá"
+   },
+   {
+    "name": "Sốt bò băm Bolognese",
+    "amount": 600.0,
+    "unit": "g"
+   },
+   {
+    "name": "Phô mai Mozzarella bào",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Parmesan",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột mì",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Sữa tươi không đường",
+    "amount": 500.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Bột nhục đậu khấu",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Làm sốt Béchamel: Đun chảy bơ, cho bột mì đảo 1 phút rồi rót từ từ sữa tươi vào khuấy liên tục đến khi sánh mịn, nêm muối tiêu và nhục đậu khấu.",
+   "Quết 1 lớp sốt bò đáy khay, lần lượt xếp xen kẽ: lá mì Lasagna – sốt bò – sốt Béchamel – phô mai (lặp lại 3 – 4 tầng), phủ dày phô mai lên mặt trên cùng.",
+   "Bọc giấy bạc nướng ở 180°C trong 25 phút, mở giấy bạc nướng thêm 15 phút cho mặt phô mai vàng ruộm."
+  ]
+ },
+ {
+  "n": 43,
+  "title": "Hamburger Bò Phô Mai",
+  "group": "Món Tây",
+  "servings": 2,
+  "servingUnit": "người",
+  "cookTime": 25,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 650,
+  "calorieUnit": "chiếc",
+  "description": "Hamburger Bò Phô Mai - 2 người, nấu khoảng 25 phút.",
+  "image": "/recipes/43.jpg",
+  "ingredients": [
+   {
+    "name": "Vỏ bánh Burger",
+    "amount": 2.0,
+    "unit": "cái"
+   },
+   {
+    "name": "Thịt bò xay có 20% mỡ",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Phô mai Cheddar lát",
+    "amount": 2.0,
+    "unit": "lát"
+   },
+   {
+    "name": "Xà lách",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Cà chua thái lát",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Hành tây tím",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Dưa chuột muối",
+    "amount": 4.0,
+    "unit": "lát"
+   },
+   {
+    "name": "Sốt Mayonnaise & tương cà",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Bơ lạt",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Muối tiêu",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Nặn thịt bò thành 2 miếng tròn dẹt rộng hơn vỏ bánh một chút, ấn lõm nhẹ ở tâm, rắc muối tiêu hai mặt.",
+   "Áp chảo lửa lớn mỗi mặt 3 phút, đặt lát phô mai Cheddar lên trên đậy vung 30 giây cho chảy. Áp chảo mặt trong vỏ bánh với chút bơ cho giòn.",
+   "Xếp lần lượt: vỏ dưới, sốt, xà lách, cà chua, thịt bò phô mai, hành tây, dưa chuột muối và vỏ trên."
+  ]
+ },
+ {
+  "n": 44,
+  "title": "Khoai Tây Chiên (French Fries) & Khoai Tây Nghiền (Mashed Potatoes)",
+  "group": "Món Tây",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 35,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 320,
+  "calorieUnit": "phần",
+  "description": "Khoai Tây Chiên (French Fries) & Khoai Tây Nghiền (Mashed Potatoes) - 4 người, nấu khoảng 35 phút.",
+  "image": "/recipes/44.jpg",
+  "ingredients": [
+   {
+    "name": "Khoai tây vàng",
+    "amount": 600,
+    "unit": "g"
+   },
+   {
+    "name": "Dầu chiên",
+    "amount": 500,
+    "unit": "ml"
+   },
+   {
+    "name": "Muối tinh",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Bơ lạt (bản nghiền)",
+    "amount": 50,
+    "unit": "g"
+   },
+   {
+    "name": "Sữa tươi ấm (bản nghiền)",
+    "amount": 100,
+    "unit": "ml"
+   },
+   {
+    "name": "Kem tươi (bản nghiền)",
+    "amount": 30,
+    "unit": "ml"
+   },
+   {
+    "name": "Tiêu trắng (bản nghiền)",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Khoai tây chiên: Cắt thanh dài, ngâm nước muối 15 phút, chần sôi 3 phút rồi để ráo khô hoàn toàn (đông đá 30 phút càng giòn). Chiên ngập dầu 2 lần (lần 1 ở 160°C, lần 2 ở 190°C) cho vàng giòn, xóc muối.",
+   "Khoai tây nghiền: Luộc chín mềm khoai tây cắt khối, chắt khô nước rồi nghiền thật mịn khi còn nóng. Trộn đều bơ lạt, sữa ấm, kem tươi, muối và tiêu trắng đến khi bông mượt."
+  ]
+ },
+ {
+  "n": 45,
+  "title": "Bánh Mì Bơ Tỏi (Garlic Bread)",
+  "group": "Món Tây",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 20,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 280,
+  "calorieUnit": "2 lát",
+  "description": "Bánh Mì Bơ Tỏi (Garlic Bread) - 4 người, nấu khoảng 20 phút.",
+  "image": "/recipes/45.jpg",
+  "ingredients": [
+   {
+    "name": "Bánh mì Baguette",
+    "amount": 1.0,
+    "unit": "ổ lớn"
+   },
+   {
+    "name": "Bơ lạt để mềm",
+    "amount": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tỏi băm nhuyễn",
+    "amount": 4.0,
+    "unit": "tép"
+   },
+   {
+    "name": "Rau mùi Tây Parsley băm nhỏ",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Phô mai Parmesan bào",
+    "amount": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "Muối",
+    "amount": 0.25,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Trộn đều bơ lạt mềm, tỏi băm, Parsley, Parmesan và chút muối thành hỗn hợp đồng nhất.",
+   "Cắt chéo ổ Baguette thành lát dày 2 cm, phết đều hỗn hợp bơ tỏi lên mặt bánh.",
+   "Nướng ở 190°C trong 8 – 10 phút đến khi viền bánh vàng giòn, thơm lừng mùi bơ tỏi."
+  ]
+ },
+ {
+  "n": 46,
+  "title": "Xúc Xích Đức Nướng (Bratwurst)",
+  "group": "Món Tây",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 25,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 450,
+  "calorieUnit": "phần",
+  "description": "Xúc Xích Đức Nướng (Bratwurst) - 4 người, nấu khoảng 25 phút.",
+  "image": "/recipes/46.jpg",
+  "ingredients": [
+   {
+    "name": "Xúc xích Đức Bratwurst tươi",
+    "amount": 4.0,
+    "unit": "cây ~450 g"
+   },
+   {
+    "name": "Bia Đức",
+    "amount": 250.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Hành tây thái múi",
+    "amount": 1.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Bắp cải muối chua Sauerkraut",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Mù tạt vàng Dijon",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Dầu ăn",
+    "amount": 1.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Đun sôi bia với hành tây trong chảo sâu lòng, cho xúc xích vào chần lửa nhỏ 8 phút để xúc xích chín đều mọng nước bên trong.",
+   "Vớt xúc xích ra thấm khô, nướng trên bếp than hoặc áp chảo gang với chút dầu 5 – 6 phút (lật đều) cho lớp vỏ căng bóng, xém nâu đẹp mắt.",
+   "Ăn nóng kèm bắp cải muối chua Sauerkraut, hành tây om bia và mù tạt vàng."
+  ]
+ },
+ {
+  "n": 47,
+  "title": "Salad Caesar Ức Gà Nướng",
+  "group": "Món Tây",
+  "servings": 2,
+  "servingUnit": "người",
+  "cookTime": 25,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 390,
+  "calorieUnit": "phần",
+  "description": "Salad Caesar Ức Gà Nướng - 2 người, nấu khoảng 25 phút.",
+  "image": "/recipes/47.jpg",
+  "ingredients": [
+   {
+    "name": "Xà lách Romaine",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Ức gà phi lê",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bánh mì nướng giòn Croutons",
+    "amount": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "Phô mai Parmesan bào lát",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Sốt Caesar",
+    "amount": 4.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Dầu ô liu",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Bột tỏi",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Muối tiêu",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Ướp ức gà với dầu ô liu, bột tỏi, muối tiêu rồi áp chảo chín vàng mỗi mặt 5 phút, để nghỉ rồi thái lát xéo.",
+   "Rửa sạch xà lách để thật ráo, cắt khúc vừa ăn và trộn nhẹ tay với sốt Caesar.",
+   "Xếp rau ra đĩa, đặt ức gà nướng lên trên, rắc Croutons, Parmesan bào và tiêu đen."
+  ]
+ },
+ {
+  "n": 48,
+  "title": "Salad Nga (Olivier Salad)",
+  "group": "Món Tây",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 35,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 360,
+  "calorieUnit": "phần",
+  "description": "Salad Nga (Olivier Salad) - 4 người, nấu khoảng 35 phút.",
+  "image": "/recipes/48.jpg",
+  "ingredients": [
+   {
+    "name": "Khoai tây",
+    "amount": 2.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Cà rốt",
+    "amount": 1.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Đậu Hà Lan",
+    "amount": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "Trứng gà luộc",
+    "amount": 3.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Giăm bông hoặc xúc xích hun khói",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Dưa chuột bao tử muối",
+    "amount": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "Sốt Mayonnaise",
+    "amount": 120.0,
+    "unit": "g"
+   },
+   {
+    "name": "Thì là tươi",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Muối tiêu",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Thái hạt lựu đồng đều khoai tây, cà rốt rồi luộc chín tới cùng đậu Hà Lan, vớt ra ngâm nước đá và để thật ráo.",
+   "Thái hạt lựu trứng luộc, giăm bông và dưa chuột muối.",
+   "Trộn nhẹ tất cả nguyên liệu với sốt Mayonnaise, chút muối, tiêu và thì là băm. Làm mát trong tủ lạnh 30 phút trước khi thưởng thức."
+  ]
+ },
+ {
+  "n": 49,
+  "title": "Súp Bí Đỏ / Súp Kem Nấm",
+  "group": "Món Tây",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 35,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 240,
+  "calorieUnit": "bát",
+  "description": "Súp Bí Đỏ / Súp Kem Nấm - 4 người, nấu khoảng 35 phút.",
+  "image": "/recipes/49.jpg",
+  "ingredients": [
+   {
+    "name": "Bí đỏ gọt vỏ",
+    "amount": 600.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hành tây",
+    "amount": 1.0,
+    "unit": "củ"
+   },
+   {
+    "name": "Tỏi",
+    "amount": 3.0,
+    "unit": "tép"
+   },
+   {
+    "name": "Nước dùng gà",
+    "amount": 600.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Kem tươi Whipping cream",
+    "amount": 100.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Bơ lạt",
+    "amount": 25.0,
+    "unit": "g"
+   },
+   {
+    "name": "Muối",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Tiêu",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Hạt bí rang",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Xào thơm hành tây và tỏi với bơ lạt, cho bí đỏ (hoặc nấm) vào đảo 5 phút.",
+   "Đổ nước dùng gà vào ninh mềm 20 phút rồi xay thật nhuyễn mịn (với súp nấm có thể chừa lại ít nấm xào nguyên lát để trang trí).",
+   "Đun lửa nhỏ lại, đổ kem tươi vào khuấy đều, nêm muối tiêu. Múc ra bát, rưới vòng kem tươi và rắc hạt bí rang."
+  ]
+ },
+ {
+  "n": 50,
+  "title": "Đĩa Nguội (Cold Cuts & Cheese Board)",
+  "group": "Món Tây",
+  "servings": 4,
+  "servingUnit": "người",
+  "cookTime": 15,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 380,
+  "calorieUnit": "phần",
+  "description": "Đĩa Nguội (Cold Cuts & Cheese Board) - 4 – 6 người, nấu khoảng 15 phút.",
+  "image": "/recipes/50.jpg",
+  "ingredients": [
+   {
+    "name": "Thịt nguội cắt lát (Salami, Prosciutto, Chorizo)",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "3 loại phô mai (Brie mềm, Cheddar cứng, phô mai dê)",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nho tươi & dâu tây",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Quả ô liu ngâm",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hạt óc chó & hạnh nhân",
+    "amount": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bánh quy giòn Crackers & bánh mì lát",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Mật ong hoặc mứt quả mọng",
+    "amount": 3.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Lấy phô mai ra khỏi tủ lạnh trước 20 phút để mềm và dậy mùi. Đặt các hũ nhỏ đựng mứt, mật ong và ô liu lên thớt gỗ lớn trước.",
+   "Xếp xen kẽ các khối phô mai (cắt sẵn một phần) và cuộn tròn hoặc xếp quạt các lát thịt nguội Salami, Prosciutto xung quanh.",
+   "Lấp đầy các khoảng trống bằng chùm nho, dâu tây, hạt dinh dưỡng, bánh quy giòn và trang trí nhánh hương thảo tươi."
+  ]
+ },
+ {
+  "n": 51,
+  "title": "Bánh Flan (Caramen)",
+  "group": "Tráng miệng",
+  "servings": 6,
+  "servingUnit": "cái",
+  "cookTime": 45,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 210,
+  "calorieUnit": "cái",
+  "description": "Bánh Flan (Caramen) - 6 cái, nấu khoảng 45 phút.",
+  "image": "/recipes/51.jpg",
+  "ingredients": [
+   {
+    "name": "Trứng gà",
+    "amount": 2.0,
+    "unit": "quả nguyên + 2 lòng đỏ"
+   },
+   {
+    "name": "Sữa tươi không đường",
+    "amount": 400.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Sữa đặc",
+    "amount": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường làm caramel",
+    "amount": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước cốt chanh",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Vani",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Thắng 70 g đường với 2 thìa nước đến màu cánh gián, thêm nước cốt chanh rồi rót tráng đáy khuôn.",
+   "Đun ấm sữa tươi và sữa đặc. Khuấy tan nhẹ trứng theo một chiều với vani, rót sữa ấm vào trộn đều rồi lọc rây 2 lần.",
+   "Rót vào khuôn, đậy nắp/bọc giấy bạc hấp lửa nhỏ 30 – 35 phút. Để mát tủ lạnh 2 tiếng trước khi úp ra đĩa."
+  ]
+ },
+ {
+  "n": 52,
+  "title": "Bánh Da Lợn",
+  "group": "Tráng miệng",
+  "servings": 8,
+  "servingUnit": "miếng",
+  "cookTime": 60,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 260,
+  "calorieUnit": "miếng",
+  "description": "Bánh Da Lợn - 8 miếng, nấu khoảng 60 phút.",
+  "image": "/recipes/52.jpg",
+  "ingredients": [
+   {
+    "name": "Bột năng",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột gạo",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 400.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Nước cốt lá dứa",
+    "amount": 200.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Đậu xanh cà vỏ hấp chín",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường cát trắng",
+    "amount": 180.0,
+    "unit": "g"
+   },
+   {
+    "name": "Muối",
+    "amount": 0.25,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Bột xanh: Trộn 150 g bột năng, 25 g bột gạo, 100 g đường, 200 ml nước cốt dừa và 200 ml nước lá dứa, lọc rây mịn.",
+   "Bột vàng: Xay nhuyễn đậu xanh hấp chín với 100 g bột năng, 25 g bột gạo, 80 g đường và 200 ml nước cốt dừa.",
+   "Đổ từng lớp mỏng xen kẽ (xanh – vàng) vào khuôn thoa dầu, hấp mỗi lớp 5 – 7 phút cho se mặt rồi mới đổ lớp tiếp theo. Để nguội hoàn toàn mới cắt miếng."
+  ]
+ },
+ {
+  "n": 53,
+  "title": "Bánh Bò Thốt Nốt / Bánh Bò Rễ Tre",
+  "group": "Tráng miệng",
+  "servings": 8,
+  "servingUnit": "miếng",
+  "cookTime": 55,
+  "timeNote": "+2 giờ ủ",
+  "difficulty": "hard",
+  "calories": 240,
+  "calorieUnit": "miếng",
+  "description": "Bánh Bò Thốt Nốt / Bánh Bò Rễ Tre - 8 miếng, nấu khoảng 55 phút (+2 giờ ủ).",
+  "image": "/recipes/53.jpg",
+  "ingredients": [
+   {
+    "name": "Bột gạo",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột năng",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường thốt nốt",
+    "amount": 180.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 300.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Nước dừa tươi",
+    "amount": 100.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Men nở Instant",
+    "amount": 5.0,
+    "unit": "g"
+   },
+   {
+    "name": "Dầu ăn",
+    "amount": 1.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Đun tan đường thốt nốt với nước dừa tươi và nước cốt dừa, để nguội ấm (35°C). Kích hoạt men nở với chút nước ấm.",
+   "Trộn bột gạo, bột năng, men nở và nước đường cốt dừa khuấy mịn, bọc kín ủ nơi ấm 2 tiếng đến khi bột nổi bọt khí rễ tre.",
+   "Làm nóng khuôn phết dầu trong xửng, đổ bột vào hấp lửa lớn 25 – 30 phút (trải khăn dưới nắp nồi chống đọng nước)."
+  ]
+ },
+ {
+  "n": 54,
+  "title": "Bánh Chuối Nướng / Bánh Khoai Mì Nướng",
+  "group": "Tráng miệng",
+  "servings": 8,
+  "servingUnit": "miếng",
+  "cookTime": 60,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 270,
+  "calorieUnit": "miếng",
+  "description": "Bánh Chuối Nướng / Bánh Khoai Mì Nướng - 8 miếng, nấu khoảng 60 phút.",
+  "image": "/recipes/54.jpg",
+  "ingredients": [
+   {
+    "name": "Chuối sứ chín mùi",
+    "amount": 700.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bánh mì sandwich",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 250.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Sữa đặc",
+    "amount": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "Sữa tươi",
+    "amount": 100.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Bơ đun chảy",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường thốt nốt",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Rượu Rum",
+    "amount": 2.0,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Cắt lát chuối ướp đường và rượu Rum 30 phút. Ngâm bánh mì xé nhỏ vào hỗn hợp cốt dừa, sữa đặc, sữa tươi và bơ cho mềm nhuyễn.",
+   "Trộn đều chuối vào hỗn hợp (chừa vài lát xếp mặt trên). (Nếu làm bánh khoai mì: trộn khoai mì mài với cốt dừa, sữa đặc, bơ, chút bột năng và đường).",
+   "Đổ khuôn lót giấy nến, nướng ở 175°C trong 50 – 60 phút cho vàng nâu thơm lừng. Để nguội cắt miếng."
+  ]
+ },
+ {
+  "n": 55,
+  "title": "Bánh Su Kem",
+  "group": "Tráng miệng",
+  "servings": 15,
+  "servingUnit": "chiếc",
+  "cookTime": 50,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 140,
+  "calorieUnit": "chiếc",
+  "description": "Bánh Su Kem - 15 chiếc, nấu khoảng 50 phút.",
+  "image": "/recipes/55.jpg",
+  "ingredients": [
+   {
+    "name": "Nước",
+    "amount": 120.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Bơ lạt",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột mì đa dụng",
+    "amount": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "Trứng gà",
+    "amount": 2.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Muối",
+    "amount": 1.0,
+    "unit": "nhúm"
+   },
+   {
+    "name": "Đường",
+    "amount": 45.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột bắp",
+    "amount": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "Sữa tươi",
+    "amount": 250.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Vani",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Nhân kem: Đánh lòng đỏ với đường và bột bắp, đổ sữa nóng vào khuấy đều rồi đun lửa nhỏ đến khi sánh mịn, thêm vani để nguội lạnh.",
+   "Vỏ bánh: Đun sôi nước, bơ và muối; tắt bếp đổ bột mì vào khuấy nhanh thành khối ráo. Để nguội bớt rồi đánh từng quả trứng vào đến khi bột mịn dẻo.",
+   "Bắt bột ra khay, nướng 200°C trong 15 phút rồi hạ 180°C nướng thêm 10 phút cho vỏ phồng giòn. Đợi nguội rồi bơm nhân kem lạnh vào bên trong."
+  ]
+ },
+ {
+  "n": 56,
+  "title": "Tiramisu (Ý)",
+  "group": "Tráng miệng",
+  "servings": 6,
+  "servingUnit": "phần",
+  "cookTime": 30,
+  "timeNote": "+4 giờ lạnh",
+  "difficulty": "medium",
+  "calories": 340,
+  "calorieUnit": "phần",
+  "description": "Tiramisu (Ý) - 6 phần, nấu khoảng 30 phút (+4 giờ lạnh).",
+  "image": "/recipes/56.jpg",
+  "ingredients": [
+   {
+    "name": "Phô mai Mascarpone",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Whipping cream",
+    "amount": 200.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Bánh Ladyfingers",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lòng đỏ trứng",
+    "amount": 3.0,
+    "unit": "cái"
+   },
+   {
+    "name": "Đường",
+    "amount": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "Cà phê Espresso nguội",
+    "amount": 200.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Rượu Rum",
+    "amount": 2.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Bột cacao",
+    "amount": 20.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Đánh cách thủy lòng đỏ với đường đến khi bông sáng, để nguội rồi trộn mịn cùng Mascarpone.",
+   "Đánh bông mềm Whipping cream rồi trộn nhẹ (fold) vào hỗn hợp Mascarpone.",
+   "Nhúng nhanh bánh Ladyfingers qua cà phê pha Rum, xếp xen kẽ lớp bánh – lớp kem. Làm lạnh tối thiểu 4 giờ và rây bột cacao trước khi ăn."
+  ]
+ },
+ {
+  "n": 57,
+  "title": "Cheesecake (Mỹ - New York Cheesecake)",
+  "group": "Tráng miệng",
+  "servings": 8,
+  "servingUnit": "miếng",
+  "cookTime": 70,
+  "timeNote": "+4 giờ lạnh",
+  "difficulty": "medium",
+  "calories": 410,
+  "calorieUnit": "miếng",
+  "description": "Cheesecake (Mỹ - New York Cheesecake) - 8 miếng, nấu khoảng 70 phút (+4 giờ lạnh).",
+  "image": "/recipes/57.jpg",
+  "ingredients": [
+   {
+    "name": "Bánh quy nghiền mịn",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bơ lạt đun chảy",
+    "amount": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "Phô mai kem Cream Cheese để mềm",
+    "amount": 450.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường",
+    "amount": 120.0,
+    "unit": "g"
+   },
+   {
+    "name": "Kem chua Sour Cream",
+    "amount": 120.0,
+    "unit": "g"
+   },
+   {
+    "name": "Trứng gà",
+    "amount": 2.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Bột bắp",
+    "amount": 15.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tinh chất vani",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Trộn bánh quy nghiền với bơ chảy, nén chặt xuống đáy khuôn đế rời, nướng sơ 170°C trong 10 phút.",
+   "Đánh mịn Cream Cheese với đường, lần lượt cho Sour Cream, bột bắp, vani và từng quả trứng vào trộn đều (không đánh quá lâu tránh bọt khí).",
+   "Đổ vào khuôn, nướng cách thủy ở 160°C trong 50 phút. Tắt lò hé cửa 30 phút để bánh không nứt mặt, sau đó làm lạnh ít nhất 4 giờ."
+  ]
+ },
+ {
+  "n": 58,
+  "title": "Bánh Tart Trứng (Hồng Kông / Bồ Đào Nha)",
+  "group": "Tráng miệng",
+  "servings": 10,
+  "servingUnit": "chiếc",
+  "cookTime": 30,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 210,
+  "calorieUnit": "chiếc",
+  "description": "Bánh Tart Trứng (Hồng Kông / Bồ Đào Nha) - 10 chiếc, nấu khoảng 30 phút.",
+  "image": "/recipes/58.jpg",
+  "ingredients": [
+   {
+    "name": "Đế bánh tart trứng ngàn lớp đông lạnh",
+    "amount": 10.0,
+    "unit": "đế"
+   },
+   {
+    "name": "Lòng đỏ trứng gà",
+    "amount": 3.0,
+    "unit": "cái"
+   },
+   {
+    "name": "Sữa tươi không đường",
+    "amount": 120.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Whipping cream",
+    "amount": 100.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Sữa đặc",
+    "amount": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường",
+    "amount": 25.0,
+    "unit": "g"
+   },
+   {
+    "name": "Vani",
+    "amount": 0.5,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Hòa tan đường và sữa đặc vào sữa tươi ấm, thêm Whipping cream và vani.",
+   "Khuấy tan nhẹ lòng đỏ trứng, đổ hỗn hợp sữa kem vào trộn đều rồi lọc qua rây cho thật mịn.",
+   "Rót nhân đầy 80% các đế bánh tart, nướng ở 200°C trong 18 – 20 phút đến khi đế phồng giòn và mặt kem xém nâu đặc trưng."
+  ]
+ },
+ {
+  "n": 59,
+  "title": "Bánh Mochi (Nhật Bản)",
+  "group": "Tráng miệng",
+  "servings": 8,
+  "servingUnit": "chiếc",
+  "cookTime": 40,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 190,
+  "calorieUnit": "chiếc",
+  "description": "Bánh Mochi (Nhật Bản) - 8 chiếc, nấu khoảng 40 phút.",
+  "image": "/recipes/59.jpg",
+  "ingredients": [
+   {
+    "name": "Bột gạo nếp Nhật Shiratamako hoặc bột nếp mịn",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột bắp",
+    "amount": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Sữa tươi",
+    "amount": 200.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Dầu ăn",
+    "amount": 1.0,
+    "unit": "thìa"
+   },
+   {
+    "name": "Nhân đậu đỏ nghiền",
+    "amount": 160.0,
+    "unit": "g"
+   },
+   {
+    "name": "Dâu tây tươi",
+    "amount": 8.0,
+    "unit": "quả"
+   }
+  ],
+  "steps": [
+   "Bọc kín từng quả dâu tây tươi bằng 20 g nhân đậu đỏ vo tròn, cất tủ mát.",
+   "Trộn bột nếp, bột bắp, đường, sữa tươi và dầu ăn lọc mịn, bọc màng bọc hấp 20 phút (hoặc quay vi sóng 3 phút, đảo giữa chừng) cho bột chín dẻo trong.",
+   "Rắc bột bắp rang chín lên bàn chống dính, chia vỏ Mochi thành 8 phần, cán mỏng rồi bọc kín viên nhân đậu đỏ dâu tây."
+  ]
+ },
+ {
+  "n": 60,
+  "title": "Bánh Brownie / Lava Sô-cô-la",
+  "group": "Tráng miệng",
+  "servings": 6,
+  "servingUnit": "phần",
+  "cookTime": 30,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 350,
+  "calorieUnit": "phần",
+  "description": "Bánh Brownie / Lava Sô-cô-la - 6 phần, nấu khoảng 30 phút.",
+  "image": "/recipes/60.jpg",
+  "ingredients": [
+   {
+    "name": "Sô-cô-la đen 70%",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bơ lạt",
+    "amount": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "Trứng gà",
+    "amount": 2.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Đường cát mịn",
+    "amount": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột mì đa dụng",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột cacao",
+    "amount": 15.0,
+    "unit": "g"
+   },
+   {
+    "name": "Muối",
+    "amount": 1.0,
+    "unit": "nhúm"
+   }
+  ],
+  "steps": [
+   "Đun cách thủy sô-cô-la đen và bơ lạt cho tan chảy mịn. Đánh tan trứng với đường đến khi hơi bông sáng rồi trộn cùng hỗn hợp sô-cô-la.",
+   "Rây bột mì, bột cacao và muối vào trộn nhẹ tay vừa hòa quyện.",
+   "Bản Lava: Đổ vào khuôn nhỏ phết bơ, nướng ở 210°C đúng 8 – 10 phút cho vỏ chín mà lòng còn chảy. Bản Brownie: Đổ khuôn vuông nướng ở 175°C trong 22 – 25 phút."
+  ]
+ },
+ {
+  "n": 61,
+  "title": "Panna Cotta Dâu Tây",
+  "group": "Tráng miệng",
+  "servings": 4,
+  "servingUnit": "hũ",
+  "cookTime": 20,
+  "timeNote": "+4 giờ lạnh",
+  "difficulty": "easy",
+  "calories": 290,
+  "calorieUnit": "hũ",
+  "description": "Panna Cotta Dâu Tây - 4 hũ, nấu khoảng 20 phút (+4 giờ lạnh).",
+  "image": "/recipes/61.jpg",
+  "ingredients": [
+   {
+    "name": "Whipping cream",
+    "amount": 250.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Sữa tươi",
+    "amount": 150.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Đường",
+    "amount": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "Gelatin",
+    "amount": 7.0,
+    "unit": "g"
+   },
+   {
+    "name": "Vani",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   },
+   {
+    "name": "Dâu tây tươi",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước cốt chanh",
+    "amount": 1.0,
+    "unit": "thìa cà phê"
+   }
+  ],
+  "steps": [
+   "Ngâm nở gelatin. Đun ấm Whipping cream, sữa tươi và 50 g đường (không đun sôi), tắt bếp hòa tan gelatin và vani, rót hũ làm lạnh 4 giờ.",
+   "Đun nhỏ lửa dâu tây cắt nhỏ với 30 g đường và nước cốt chanh 10 phút làm sốt, để nguội phủ lên mặt bánh."
+  ]
+ },
+ {
+  "n": 62,
+  "title": "Bánh Mousse Sô-cô-la Đen",
+  "group": "Tráng miệng",
+  "servings": 4,
+  "servingUnit": "ly",
+  "cookTime": 25,
+  "timeNote": "+3 giờ lạnh",
+  "difficulty": "medium",
+  "calories": 360,
+  "calorieUnit": "ly",
+  "description": "Bánh Mousse Sô-cô-la Đen - 4 ly, nấu khoảng 25 phút (+3 giờ lạnh).",
+  "image": "/recipes/62.jpg",
+  "ingredients": [
+   {
+    "name": "Sô-cô-la đen 70%",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Whipping cream",
+    "amount": 250.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Bơ lạt",
+    "amount": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "Trứng gà tách lòng",
+    "amount": 2.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Đường mịn",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột cacao & quả mọng trang trí",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Đun chảy sô-cô-la và bơ, để ấm rồi trộn 2 lòng đỏ trứng vào.",
+   "Đánh bông cứng lòng trắng trứng với đường; đánh bông mềm Whipping cream.",
+   "Trộn nhẹ (fold) kem tươi và lòng trắng vào sô-cô-la, chia ly làm lạnh 3 giờ, rắc cacao và quả mọng."
+  ]
+ },
+ {
+  "n": 63,
+  "title": "Chè Khúc Bạch",
+  "group": "Tráng miệng",
+  "servings": 5,
+  "servingUnit": "bát",
+  "cookTime": 30,
+  "timeNote": "+4 giờ lạnh",
+  "difficulty": "easy",
+  "calories": 280,
+  "calorieUnit": "bát",
+  "description": "Chè Khúc Bạch - 5 bát, nấu khoảng 30 phút (+4 giờ lạnh).",
+  "image": "/recipes/63.jpg",
+  "ingredients": [
+   {
+    "name": "Whipping cream",
+    "amount": 250.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Sữa tươi",
+    "amount": 250.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Gelatin",
+    "amount": 15.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường phèn",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nhãn tươi hoặc vải ngâm",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hạnh nhân lát rang vàng",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá dứa",
+    "amount": 3.0,
+    "unit": "lá"
+   },
+   {
+    "name": "Bột Matcha",
+    "amount": 5.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Đun ấm sữa tươi, Whipping cream và 50 g đường phèn, tắt bếp hòa tan gelatin đã ngâm nở. Chia 2 phần (trắng và Matcha), đổ khuôn làm lạnh 4 giờ rồi cắt viên răng cưa.",
+   "Nấu 1 lít nước với 100 g đường phèn và lá dứa trong 10 phút, để mát.",
+   "Xếp khúc bạch, nhãn/vải vào bát, chan nước đường lạnh, thêm đá và hạnh nhân lát rang."
+  ]
+ },
+ {
+  "n": 64,
+  "title": "Chè Dưỡng Nhan",
+  "group": "Tráng miệng",
+  "servings": 6,
+  "servingUnit": "chai/bát",
+  "cookTime": 35,
+  "timeNote": "+ngâm nguyên liệu",
+  "difficulty": "easy",
+  "calories": 160,
+  "calorieUnit": "phần",
+  "description": "Chè Dưỡng Nhan - 6 chai/bát, nấu khoảng 35 phút (+ngâm nguyên liệu).",
+  "image": "/recipes/64.jpg",
+  "ingredients": [
+   {
+    "name": "Nhựa đào khô",
+    "amount": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "Tuyết yến",
+    "amount": 10.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bồ mễ",
+    "amount": 15.0,
+    "unit": "g"
+   },
+   {
+    "name": "Táo đỏ cắt lát",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Kỷ tử",
+    "amount": 15.0,
+    "unit": "g"
+   },
+   {
+    "name": "Long nhãn khô",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hạt chia",
+    "amount": 10.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường phèn",
+    "amount": 120.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá dứa",
+    "amount": 3.0,
+    "unit": "lá"
+   }
+  ],
+  "steps": [
+   "Ngâm riêng nhựa đào, tuyết yến và bồ mễ trong nước sạch 12 tiếng cho nở bung, nhặt sạch tạp chất.",
+   "Đun sôi 1.5 lít nước với lá dứa, đường phèn và táo đỏ 15 phút.",
+   "Cho nhựa đào, bồ mễ, long nhãn vào nấu 5 phút rồi cho tuyết yến, kỷ tử và hạt chia vào khuấy nhẹ, tắt bếp ngay để tuyết yến không bị tan. Uống lạnh."
+  ]
+ },
+ {
+  "n": 65,
+  "title": "Chè Thái (Chè Sầu Riêng)",
+  "group": "Tráng miệng",
+  "servings": 5,
+  "servingUnit": "ly",
+  "cookTime": 40,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 340,
+  "calorieUnit": "ly",
+  "description": "Chè Thái (Chè Sầu Riêng) - 5 ly, nấu khoảng 40 phút.",
+  "image": "/recipes/65.jpg",
+  "ingredients": [
+   {
+    "name": "Cơm sầu riêng chín xay nhuyễn",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Mít chín xé sợi",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nhãn/vải tươi",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Thạch rau câu lá dứa & thốt nốt",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Hạt đác rim",
+    "amount": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "Sữa tươi không đường",
+    "amount": 400.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 200.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Sữa đặc",
+    "amount": 100.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Đun sôi nhẹ nước cốt dừa, sữa tươi và sữa đặc, để nguội hoàn toàn rồi trộn đều phần cơm sầu riêng xay nhuyễn vào tạo nước sốt sầu riêng béo thơm.",
+   "Cắt sợi thạch lá dứa, mít và thốt nốt.",
+   "Xếp tất cả topping vào ly, chan ngập nước cốt sữa sầu riêng và thêm đá bào."
+  ]
+ },
+ {
+  "n": 66,
+  "title": "Chè Đậu Đen / Chè Đậu Xanh Nha Đam",
+  "group": "Tráng miệng",
+  "servings": 5,
+  "servingUnit": "bát",
+  "cookTime": 50,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 230,
+  "calorieUnit": "bát",
+  "description": "Chè Đậu Đen / Chè Đậu Xanh Nha Đam - 5 bát, nấu khoảng 50 phút.",
+  "image": "/recipes/66.jpg",
+  "ingredients": [
+   {
+    "name": "Đậu đen xanh lòng",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nha đam tươi",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường cát/đường phèn",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá dứa",
+    "amount": 3.0,
+    "unit": "lá"
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 150.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Trân châu dừa",
+    "amount": 50.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Ngâm đậu 4 tiếng, ninh mềm với 1.5 lít nước và lá dứa. Chắt phần hạt đậu ra xào nhẹ với đường 5 phút cho thấm rồi đổ lại nồi nước đậu.",
+   "Gọt sạch vỏ xanh nha đam, cắt hạt lựu, bóp kỹ với muối và chanh xả sạch nhớt, chần nước sôi 30 giây rồi ngâm nước đá đường cho giòn.",
+   "Múc chè đậu ra ly, thêm nha đam giòn, trân châu, đá viên và chan nước cốt dừa."
+  ]
+ },
+ {
+  "n": 67,
+  "title": "Chè Bưởi",
+  "group": "Tráng miệng",
+  "servings": 6,
+  "servingUnit": "bát",
+  "cookTime": 60,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 290,
+  "calorieUnit": "bát",
+  "description": "Chè Bưởi - 6 bát, nấu khoảng 60 phút.",
+  "image": "/recipes/67.jpg",
+  "ingredients": [
+   {
+    "name": "Cùi bưởi trắng cắt hạt lựu",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đậu xanh cà vỏ",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột năng",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường thốt nốt",
+    "amount": 180.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 250.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Lá dứa",
+    "amount": 3.0,
+    "unit": "lá"
+   },
+   {
+    "name": "Muối hạt",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Nước hoa bưởi",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Bóp xả cùi bưởi nhiều lần với muối đến khi hết đắng, vắt ráo. Rim cùi bưởi với 50 g đường, áo đều 80 g bột năng rồi luộc sôi nổi lên, thả ngay vào nước đá cho giòn sần sật.",
+   "Hấp chín đậu xanh nguyên hạt. Nấu sôi 1.2 lít nước với lá dứa và 130 g đường thốt nốt, hòa tan 70 g bột năng còn lại đổ vào khuấy sánh.",
+   "Trút cùi bưởi và đậu xanh vào khuấy đều, thêm chút nước hoa bưởi. Múc ra bát chan nước cốt dừa nấu sánh và ăn kèm đá."
+  ]
+ },
+ {
+  "n": 68,
+  "title": "Chè Trôi Nước (Bánh Trôi Tàu)",
+  "group": "Tráng miệng",
+  "servings": 5,
+  "servingUnit": "bát",
+  "cookTime": 55,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 320,
+  "calorieUnit": "bát",
+  "description": "Chè Trôi Nước (Bánh Trôi Tàu) - 5 bát, nấu khoảng 55 phút.",
+  "image": "/recipes/68.jpg",
+  "ingredients": [
+   {
+    "name": "Bột gạo nếp",
+    "amount": 300.0,
+    "unit": "g"
+   },
+   {
+    "name": "Khoai lang luộc nghiền",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đậu xanh cà vỏ",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường mật/đường thốt nốt",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Gừng tươi thái sợi",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 200.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Mè trắng rang",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Đậu phộng rang",
+    "amount": 0,
+    "unit": ""
+   }
+  ],
+  "steps": [
+   "Hấp chín đậu xanh, sên với 50 g đường và chút dầu ăn rồi vo viên nhân. Nhào bột nếp, khoai lang nghiền và 230 ml nước ấm thành khối dẻo, bọc kín nhân vo tròn.",
+   "Luộc viên chè trong nước sôi đến khi nổi lên thì vớt thả vào bát nước lạnh cho đỡ dính.",
+   "Nấu 1 lít nước với 150 g đường thốt nốt và gừng thái sợi, thả viên bánh vào đun lửa nhỏ 10 phút cho thấm ngọt. Múc nóng, chan nước cốt dừa và rắc mè rang."
+  ]
+ },
+ {
+  "n": 69,
+  "title": "Chè Bà Ba",
+  "group": "Tráng miệng",
+  "servings": 6,
+  "servingUnit": "bát",
+  "cookTime": 50,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 310,
+  "calorieUnit": "bát",
+  "description": "Chè Bà Ba - 6 bát, nấu khoảng 50 phút.",
+  "image": "/recipes/69.jpg",
+  "ingredients": [
+   {
+    "name": "Khoai lang mật",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Khoai môn",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đậu xanh cà vỏ",
+    "amount": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bột báng & bột khoai ngâm nở",
+    "amount": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nấm mèo trắng (tùy chọn)",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 400.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Đường cát",
+    "amount": 180.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá dứa",
+    "amount": 3.0,
+    "unit": "lá"
+   },
+   {
+    "name": "Muối",
+    "amount": 0.25,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Cắt miếng vuông khoai lang và khoai môn, hấp sơ cho chín tới để không bị nát. Luộc chín trong bột báng và bột khoai.",
+   "Nấu mềm đậu xanh với 1 lít nước và lá dứa. Cho khoai lang, khoai môn, bột báng, bột khoai và đường vào nấu lửa nhỏ 10 phút.",
+   "Đổ nước cốt dừa và chút muối vào khuấy nhẹ cho sôi lăn tăn lại rồi tắt bếp. Ăn nóng hoặc thêm đá đều ngon."
+  ]
+ },
+ {
+  "n": 70,
+  "title": "Chè Chuối Chưng",
+  "group": "Tráng miệng",
+  "servings": 5,
+  "servingUnit": "bát",
+  "cookTime": 35,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 300,
+  "calorieUnit": "bát",
+  "description": "Chè Chuối Chưng - 5 bát, nấu khoảng 35 phút.",
+  "image": "/recipes/70.jpg",
+  "ingredients": [
+   {
+    "name": "Chuối sứ chín",
+    "amount": 6.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Bột báng",
+    "amount": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 400.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Nước dão dừa",
+    "amount": 400.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Đường cát",
+    "amount": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá dứa",
+    "amount": 3.0,
+    "unit": "lá"
+   },
+   {
+    "name": "Đậu phộng rang giã dập",
+    "amount": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "Mè rang",
+    "amount": 0,
+    "unit": ""
+   },
+   {
+    "name": "Muối",
+    "amount": 0.25,
+    "unit": "thìa"
+   }
+  ],
+  "steps": [
+   "Lột vỏ chuối cắt khoanh dày 1.5 cm, ướp với 30 g đường và chút muối trong 15 phút. Ngâm bột báng 20 phút rồi luộc chín trong.",
+   "Đun sôi nước dão dừa, lá dứa và 70 g đường, cho chuối vào nấu lửa vừa 10 phút.",
+   "Cho bột báng và nước cốt dừa đặc vào đun sôi nhẹ lại rồi tắt bếp. Múc ra bát rắc thật nhiều đậu phộng và mè rang."
+  ]
+ },
+ {
+  "n": 71,
+  "title": "Chè Hạt Sen Long Nhãn",
+  "group": "Tráng miệng",
+  "servings": 5,
+  "servingUnit": "bát",
+  "cookTime": 40,
+  "timeNote": "",
+  "difficulty": "easy",
+  "calories": 210,
+  "calorieUnit": "bát",
+  "description": "Chè Hạt Sen Long Nhãn - 5 bát, nấu khoảng 40 phút.",
+  "image": "/recipes/71.jpg",
+  "ingredients": [
+   {
+    "name": "Hạt sen tươi đã bỏ tâm",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nhãn lồng tươi bóc vỏ bỏ hạt",
+    "amount": 25.0,
+    "unit": "quả"
+   },
+   {
+    "name": "Đường phèn",
+    "amount": 130.0,
+    "unit": "g"
+   },
+   {
+    "name": "Lá dứa",
+    "amount": 2.0,
+    "unit": "lá"
+   }
+  ],
+  "steps": [
+   "Nấu chín mềm hạt sen với 1.2 lít nước (giữ hạt còn nguyên không nát), vớt hạt sen ra để riêng.",
+   "Hòa tan đường phèn và lá dứa vào nước luộc hạt sen đun sôi 5 phút.",
+   "Khéo léo nhét từng hạt sen vào trong cùi nhãn tươi, thả vào nồi nước đường đun sôi lăn tăn đúng 2 phút rồi tắt bếp để nhãn giữ độ giòn thanh. Dùng ấm hoặc ướp lạnh."
+  ]
+ },
+ {
+  "n": 72,
+  "title": "Chè Đậu Đỏ Bánh Lọt",
+  "group": "Tráng miệng",
+  "servings": 5,
+  "servingUnit": "bát",
+  "cookTime": 60,
+  "timeNote": "",
+  "difficulty": "medium",
+  "calories": 310,
+  "calorieUnit": "bát",
+  "description": "Chè Đậu Đỏ Bánh Lọt - 5 bát, nấu khoảng 60 phút.",
+  "image": "/recipes/72.jpg",
+  "ingredients": [
+   {
+    "name": "Đậu đỏ hạt nhỏ",
+    "amount": 250.0,
+    "unit": "g"
+   },
+   {
+    "name": "Bánh lọt lá dứa tươi",
+    "amount": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "Đường cát",
+    "amount": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "Nước cốt dừa",
+    "amount": 300.0,
+    "unit": "ml"
+   },
+   {
+    "name": "Bột năng",
+    "amount": 1.0,
+    "unit": "thìa canh"
+   },
+   {
+    "name": "Muối",
+    "amount": 0.25,
+    "unit": "thìa"
+   },
+   {
+    "name": "Lá dứa",
+    "amount": 2.0,
+    "unit": "lá"
+   }
+  ],
+  "steps": [
+   "Ngâm đậu đỏ 6 tiếng, ninh lửa nhỏ 45 phút đến khi hạt đậu mềm bở. Cho đường vào sên lửa nhỏ 10 phút cho đậu ngọt đậm.",
+   "Nấu sôi nước cốt dừa với lá dứa, chút muối, 2 thìa đường và 1 thìa bột năng hòa nước để tạo độ sánh béo.",
+   "Múc đậu đỏ vào ly, thêm bánh lọt lá dứa xanh mướt, chan nước cốt dừa sánh mịn (có thể ăn ấm hoặc thêm đá bào)."
+  ]
+ }
+]
