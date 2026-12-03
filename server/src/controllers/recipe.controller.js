@@ -136,7 +136,7 @@ export const createRecipe = asyncHandler(async (req, res) => {
   const recipe = await Recipe.create({
     ...pickFields(req.body),
     author: req.user.id,
-    image: req.file ? `/uploads/${req.file.filename}` : "",
+    image: req.file ? req.file.url : "",
     status: "pending", // chờ admin duyệt
   });
   res.status(201).json(recipe);
@@ -146,7 +146,7 @@ export const createRecipe = asyncHandler(async (req, res) => {
 export const updateRecipe = asyncHandler(async (req, res) => {
   const recipe = req.recipe;
   recipe.set(pickFields(req.body));
-  if (req.file) recipe.image = `/uploads/${req.file.filename}`;
+  if (req.file) recipe.image = req.file.url;
   if (req.user.role !== "admin") recipe.status = "pending"; // sửa xong phải duyệt lại
   await recipe.save();
   res.json(recipe);
