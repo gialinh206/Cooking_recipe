@@ -100,7 +100,7 @@ const Home = () => {
             style={{ "--d": ".4s" }}
           >
             <Link
-              to="/register"
+              to="/meal-plan"
               className="rounded-full bg-[#a63849] px-8 py-4 font-bold text-white transition hover:bg-[#922f3f]"
             >
               Bắt đầu viết sổ
